@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary-fixed-variant": "#254e46", "on-secondary-container": "#63635e", "surface-container": "#e9efec", "error-container": "#ffdad6", "on-secondary-fixed": "#1b1c18", "primary-container": "#123d36", "surface-variant": "#dee4e0", "on-secondary-fixed-variant": "#474743", "on-tertiary": "#ffffff", "background": "#f5fbf7", "on-tertiary-fixed": "#2b1700", "tertiary": "#331c00", "surface-container-high": "#e4e9e6", "on-surface": "#171d1b", "surface": "#f5fbf7", "secondary-container": "#e1e0da", "on-secondary": "#ffffff", "on-tertiary-container": "#d19348", "tertiary-fixed": "#ffddba", "tertiary-container": "#502f00", "on-surface-variant": "#414846", "on-background": "#171d1b", "inverse-surface": "#2c3230", "surface-container-lowest": "#ffffff", "surface-dim": "#d5dbd8", "inverse-primary": "#a4cfc5", "surface-bright": "#f5fbf7", "surface-container-low": "#eff5f1", "surface-tint": "#3d665e", "on-primary": "#ffffff", "error": "#ba1a1a", "on-primary-container": "#7ea89e", "on-tertiary-fixed-variant": "#673d00", "primary": "#002621", "secondary-fixed-dim": "#c8c6c1", "on-error-container": "#93000a", "tertiary-fixed-dim": "#fdb96a", "secondary": "#5f5f5a", "outline": "#717976", "on-primary-fixed": "#00201b", "on-error": "#ffffff", "secondary-fixed": "#e4e2dd", "surface-container-highest": "#dee4e0", "primary-fixed-dim": "#a4cfc5", "outline-variant": "#c0c8c5", "primary-fixed": "#c0ece1", "inverse-on-surface": "#ecf2ef" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter-mobile": "1rem", "space-xs": "0.25rem", "margin": "4rem", "space-lg": "1.75rem", "gutter": "1.5rem", "space-xl": "3rem", "space-sm": "0.5rem", "space-md": "1rem", "margin-tablet": "2rem", "margin-mobile": "1.25rem" }, "fontFamily": { "body-md": ["Inter"], "headline-display": ["Playfair Display"], "headline-lg-mobile": ["Playfair Display"], "headline-lg": ["Playfair Display"], "headline-md": ["Playfair Display"], "body-sm": ["Inter"], "headline-display-mobile": ["Playfair Display"], "label-lg": ["Inter"], "headline-sm": ["Playfair Display"], "label-md": ["Inter"], "body-lg": ["Inter"], "label-sm": ["Inter"] }, "fontSize": { "body-md": ["15px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-display": ["56px", { "lineHeight": "68px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }], "body-sm": ["13px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "400" }], "headline-display-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-sm": ["22px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "500" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.1em", "fontWeight": "600" }] } } } }</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] transition-all duration-300"><div class="h-20 w-full px-margin-mobile md:px-margin-tablet lg:px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Royal Verve Luxury Travel Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCfhgm_NaB0kIxsvihgwHFu4OrxDIkhxdMqSJR1tvrMNljtBd7kSAO_P_FFq3YiBayMo50LdeJAACTQItc7aVDtSYtqOhXPah7AtSFd_THJ69KBvU4cNSbyzMyORxo7ZlSev0DPIwNZwUSYKjfb2yy9wplLjgIdDusY1b_0ULMDfyX95xC5y5fiMsQSbMQFApV75xxBX5WKbMx9Bn0cfE6hFGVeX-1LI8ILUV05aMM"/><span class="font-headline-sm text-headline-sm text-primary tracking-wide hidden sm:inline-block">Royal Verve</span></div><nav class="hidden xl:flex items-center gap-space-lg" data-active-classes="text-primary font-bold"><a aria-current="page" class="uppercase tracking-wider transition-colors text-primary font-bold" data-path="home" href="#">Home</a><a class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="destinations" href="#">Destinations</a><a class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="tour-packages" href="#">Tour Packages</a><a class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="experiences" href="#">Experiences</a><a class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="about-us" href="#">About Us</a></nav><div class="flex items-center gap-space-md"><a class="hidden md:inline-block font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact" href="#">Contact Us</a><a class="px-space-md py-space-sm rounded bg-primary-container text-on-primary font-label-lg text-label-lg uppercase tracking-wider shadow-sm hover:bg-primary transition-all duration-200" data-path="plan-trip" href="#">Plan Your Trip</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-background"><div class="flex flex-col w-full">
+<!-- ========================================================================= -->
+<!-- 1. HERO SECTION & FLOATING SEARCH DISCOVERY WIDGET                         -->
+<!-- ========================================================================= -->
+<section class="relative w-full -mt-20 overflow-visible z-20">
+<!-- Cinematic Full-Bleed Background Container -->
+<div class="relative w-full min-h-[640px] lg:min-h-[720px] flex items-center justify-center pt-28 pb-32 md:pb-40 px-margin-mobile md:px-margin-tablet lg:px-margin bg-primary overflow-hidden">
+<!-- Background Luxury Visual -->
+<div class="absolute inset-0 w-full h-full bg-cover bg-center mix-blend-overlay opacity-40 scale-105 transition-transform duration-1000 ease-out" data-alt="Cinematic luxury travel photography featuring an ethereal sunrise over mist-shrouded Himalayan lakes and grand traditional wooden shikara houseboats, bathed in amber morning golden light, deep forest emerald undertones, ultra-fine architectural detail and serenity, tailored for luxury heritage connoisseurs." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCvs96SggAu68MuYKupwr2uTUx_lcNDYxM7w5Qdg57brplg592GawAqmgTs2Oe5WnqOWFiw7eD3n8tzv88kab2ZeL_5O8d0t9Gi8ug8XfW9vH3lpSdUyEQxdt8jfMwK6YDB-_U0eMXeOdPaM35uoQGini6LrqdAGVNMtZoqaFcDuubDdRnLb3xAwoZfZ2P4iiai-UtxkkKiLTdgHPguvV43u59UqUvWEKjM12ETyg')"></div>
+<!-- Sophisticated Editorial Scrim -->
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/75 to-primary/40 pointer-events-none"></div>
+<!-- Ambient Glow Behind Heading -->
+<div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[700px] h-[360px] bg-tertiary-fixed-dim/10 rounded-full blur-[120px] pointer-events-none"></div>
+<!-- Hero Typography & CTAs -->
+<div class="relative z-10 max-w-4xl mx-auto text-center flex flex-col items-center">
+<!-- Eyebrow Badge -->
+<div class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-lowest/10 backdrop-blur-md mb-space-md">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-fixed">Bespoke Escapes • Curated For Indian Travelers</span>
+</div>
+<!-- Main Display Headline with Gold Accents -->
+<h1 class="font-headline-display text-headline-display text-on-primary text-balance mb-space-md">
+          Discover Your Next <span class="italic font-normal text-tertiary-fixed font-headline-display">Great Escape</span>
+</h1>
+<!-- Subtitle -->
+<p class="font-body-lg text-body-lg text-primary-fixed-dim/90 max-w-2xl text-balance mb-space-lg">
+          Explore extraordinary destinations, unforgettable experiences and thoughtfully curated holidays crafted with meticulous bespoke care.
+        </p>
+<!-- CTA Cluster -->
+<div class="flex flex-wrap items-center justify-center gap-space-md">
+<a class="inline-flex items-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-lg text-label-lg tracking-wider uppercase transition-all duration-300 hover:brightness-105 hover:shadow-lg hover:shadow-tertiary-fixed-dim/20" href="#destinations">
+<span>Explore Destinations</span>
+<span class="material-symbols-outlined text-[18px]">north_east</span>
+</a>
+<a class="inline-flex items-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-surface-container-lowest/10 backdrop-blur-md text-on-primary font-label-lg text-label-lg tracking-wider uppercase transition-all duration-300 hover:bg-surface-container-lowest/20" href="#tour-packages">
+<span>View Tour Packages</span>
+<span class="material-symbols-outlined text-[18px]">travel_explore</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Floating Luxury Search & Discovery Widget (Overlapping Hero Boundary) -->
+<div class="relative z-30 max-w-6xl mx-auto px-margin-mobile md:px-margin-tablet -mt-20 md:-mt-24">
+<div class="bg-surface-container-lowest rounded-2xl shadow-2xl p-space-md md:p-space-lg">
+<!-- Search Fields Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-space-md items-center">
+<!-- Field 1: Destination -->
+<div class="lg:col-span-3 flex flex-col gap-1 p-space-sm rounded-lg bg-surface-container-low transition-colors focus-within:bg-surface-container">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container">location_on</span> Destination
+            </span>
+<input class="w-full bg-transparent font-body-md text-body-md text-on-surface placeholder:text-secondary focus:outline-none truncate" placeholder="Where would you like to escape?" type="text" value="Kashmir, Bali, Dubai..."/>
+</div>
+<!-- Field 2: Dates / Season -->
+<div class="lg:col-span-3 flex flex-col gap-1 p-space-sm rounded-lg bg-surface-container-low transition-colors focus-within:bg-surface-container">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container">calendar_month</span> Travel Dates
+            </span>
+<select class="w-full bg-transparent font-body-md text-body-md text-on-surface focus:outline-none cursor-pointer">
+<option>Oct – Dec (Winter Escapes)</option>
+<option>Jan – Mar (Spring Blossoms)</option>
+<option>Apr – Jun (Summer Getaways)</option>
+<option>Flexible / Custom Dates</option>
+</select>
+</div>
+<!-- Field 3: Travelers Count -->
+<div class="lg:col-span-3 flex flex-col gap-1 p-space-sm rounded-lg bg-surface-container-low transition-colors focus-within:bg-surface-container">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container">group</span> Travelers
+            </span>
+<select class="w-full bg-transparent font-body-md text-body-md text-on-surface focus:outline-none cursor-pointer">
+<option>2 Adults (Couples Special)</option>
+<option>Family (2 Adults, 2 Kids)</option>
+<option>Solo Connoisseur</option>
+<option>Private Group (5+ Guests)</option>
+</select>
+</div>
+<!-- Field 4: Budget Indicator (INR) -->
+<div class="lg:col-span-3 flex flex-col gap-1 p-space-sm rounded-lg bg-surface-container-low transition-colors focus-within:bg-surface-container">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container">currency_rupee</span> Budget Range
+            </span>
+<select class="w-full bg-transparent font-body-md text-body-md text-on-surface focus:outline-none cursor-pointer font-medium">
+<option>₹20,000 – ₹50,000 / person</option>
+<option>₹50,000 – ₹1,00,000 / person</option>
+<option>₹1,00,000 – ₹2,50,000 / person</option>
+<option>Ultra-Luxe Bespoke (₹2.5L+)</option>
+</select>
+</div>
+</div>
+<!-- Action Bar & Quick Filters -->
+<div class="mt-space-md pt-space-sm flex flex-col md:flex-row items-center justify-between gap-space-md">
+<!-- Quick Filter Tags -->
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Trending:</span>
+<button class="px-space-sm py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm hover:bg-surface-container transition-colors">Kashmir Valleys</button>
+<button class="px-space-sm py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm hover:bg-surface-container transition-colors">Bali Villas</button>
+<button class="px-space-sm py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm hover:bg-surface-container transition-colors">Swiss Alps</button>
+<button class="px-space-sm py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm hover:bg-surface-container transition-colors">Dubai Luxury</button>
+<button class="px-space-sm py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm hover:bg-surface-container transition-colors">Goa Coastal</button>
+</div>
+<!-- Primary Search Button -->
+<button class="w-full md:w-auto inline-flex items-center justify-center gap-space-sm px-space-lg py-space-sm rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg tracking-wider uppercase transition-all duration-300 hover:bg-primary hover:shadow-md">
+<span class="material-symbols-outlined text-[20px]">search</span>
+<span>Search Packages</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 2. POPULAR DESTINATIONS: EXPLORE THE WORLD, YOUR WAY                      -->
+<!-- ========================================================================= -->
+<section class="w-full px-margin-mobile md:px-margin-tablet lg:px-margin pt-28 pb-space-xl" id="destinations">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div>
+<div class="flex items-center gap-space-xs text-tertiary-container mb-space-xs">
+<span class="material-symbols-outlined text-[20px]">explore</span>
+<span class="font-label-md text-label-md uppercase tracking-widest font-semibold">Iconic Landscapes</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Explore the World, Your Way</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1 max-w-xl">
+          Find inspiration for your next unforgettable journey across pristine valleys, regal sanctuaries, and shimmering coastlines.
+        </p>
+</div>
+<a class="hidden md:inline-flex items-center gap-space-xs font-label-lg text-label-lg uppercase tracking-wider text-primary-container hover:text-primary transition-colors group" href="#">
+<span>Explore All Destinations</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<!-- 3x2 Editorial Destination Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1: Kashmir -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1">
+<div class="relative h-96 w-full overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-108" data-alt="Dreamy landscape of Kashmir Dal Lake at dawn with a wooden ornately carved shikara boat gliding smoothly across crystalline reflections of snowcapped Pir Panjal mountain ranges and traditional Kashmiri walnut wood houseboats." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUUV9p0JCzOCHYrtJ9UPmORPJaOtNtmMArfGF7BXMzxgDOFLpZzSpycARuWthuuq0hArKuoH-COl9yFhd4Y7s2z-F3KCT6Vb4xp3bcZMx-IIYQVj-hW87PO0EOzzodGfOM2Fg6Z9bn-2ijBimu_scLL_ikOPjDGRGWYh7tuqRzoAzOA1_OkoRLo2eYMwpdzyb0-sYWXpdB9Hxjy74FcH0dHIzNsfMlbIvnQeKHHg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent"></div>
+<!-- Category & Tag Indicators -->
+<div class="absolute top-space-md left-space-md flex items-center gap-2">
+<span class="px- space-xs px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm uppercase tracking-wider">Domestic Jewel</span>
+<span class="px- space-xs px-2.5 py-1 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-sm text-label-sm uppercase tracking-wider font-semibold">No Visa Required</span>
+</div>
+<!-- Bottom Text Overlay -->
+<div class="absolute bottom-0 left-0 right-0 p-space-lg flex flex-col gap-1 text-on-primary">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-tertiary-fixed">Paradise on Earth</span>
+<h3 class="font-headline-md text-headline-md font-semibold text-on-primary group-hover:text-tertiary-fixed transition-colors">Kashmir</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim/90 line-clamp-2 mt-1">
+              Shikara rides on Dal Lake, snowcapped peaks of Gulmarg &amp; boutique heritage houseboats.
+            </p>
+<div class="pt-space-sm flex items-center justify-between">
+<span class="font-label-md text-label-md uppercase tracking-wider text-tertiary-fixed flex items-center gap-1">
+                Explore Destination <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">east</span>
+</span>
+<span class="font-body-sm text-body-sm text-primary-fixed-dim">From ₹24,999</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2: Bali -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1">
+<div class="relative h-96 w-full overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-108" data-alt="Exquisite Bali jungle sanctuary in Ubud with lush tiered green rice terraces, infinity pool edge spilling over emerald palm foliage, traditional thatched bamboo gazebos, and serene tropical morning mist." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBllGQ87VnvEIUaP-i4wny01GmU_LwuQBt61kUinGqQ6wSSbSKpGW3x-mVsa3lXOZVZzsq6dE1oYBHvJgUNxe7zBviCp4J9Y56hX7EJMcLjf5f_cX8WtO7urH570Hzerh0mouvK8b5RSyvHV6erFKvBjhiDIn4An2vgVWJu0HFcxIHBOWY6MumzQw7FiCh0ddbHlfYeNa_sELKbyePlLJh-MYwPk7m9t1Jgu3lfIg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent"></div>
+<div class="absolute top-space-md left-space-md flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm uppercase tracking-wider">International</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low/90 backdrop-blur text-secondary font-label-sm text-label-sm uppercase tracking-wider">Visa on Arrival</span>
+</div>
+<div class="absolute bottom-0 left-0 right-0 p-space-lg flex flex-col gap-1 text-on-primary">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-tertiary-fixed">The Island of the Gods</span>
+<h3 class="font-headline-md text-headline-md font-semibold text-on-primary group-hover:text-tertiary-fixed transition-colors">Bali</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim/90 line-clamp-2 mt-1">
+              Private Ubud infinity pool villas, serene cliffside temples &amp; tranquil spiritual sanctuaries.
+            </p>
+<div class="pt-space-sm flex items-center justify-between">
+<span class="font-label-md text-label-md uppercase tracking-wider text-tertiary-fixed flex items-center gap-1">
+                Explore Destination <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">east</span>
+</span>
+<span class="font-body-sm text-body-sm text-primary-fixed-dim">From ₹38,500</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3: Dubai -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1">
+<div class="relative h-96 w-full overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-108" data-alt="Futuristic Dubai twilight cityscape featuring glowing Burj Khalifa reflections in the marina waters, luxury private white yachts moored at dusk, and amber desert dunes in the distance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbd3DPCjbKfN14enkOQF1RqhczMQbydou2COjPg59gKEhIWkaGkykJArPOaMFhMrYYYLONpyYNJG63ZTiYz5GG34-HeKjdAal0mw7ZnV1ry3ztGm2AmL5NdkRObdzvIv26m29_rq0nfPmvxhDMFD1WzA791Mozfgzl1hvQ1uKBAyGEXkEchPLHRtkRyzGyyJ8_lnPrbwuAleC50yVFIoif2_ais-XG5OcmblUqrw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent"></div>
+<div class="absolute top-space-md left-space-md flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm uppercase tracking-wider">International</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low/90 backdrop-blur text-secondary font-label-sm text-label-sm uppercase tracking-wider">Express eVisa</span>
+</div>
+<div class="absolute bottom-0 left-0 right-0 p-space-lg flex flex-col gap-1 text-on-primary">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-tertiary-fixed">Futuristic Glamour</span>
+<h3 class="font-headline-md text-headline-md font-semibold text-on-primary group-hover:text-tertiary-fixed transition-colors">Dubai</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim/90 line-clamp-2 mt-1">
+              Desert dune sovereign camps, shimmering Burj skylines &amp; private sunset yacht cruises.
+            </p>
+<div class="pt-space-sm flex items-center justify-between">
+<span class="font-label-md text-label-md uppercase tracking-wider text-tertiary-fixed flex items-center gap-1">
+                Explore Destination <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">east</span>
+</span>
+<span class="font-body-sm text-body-sm text-primary-fixed-dim">From ₹42,999</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 4: Switzerland -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1">
+<div class="relative h-96 w-full overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-108" data-alt="Iconic Swiss Alps scenery with the red Glacier Express train crossing a dramatic stone viaduct amidst pristine snowy pine forests and towering Matterhorn alpine peaks under a crisp blue sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATIAIQmMkn3Qz5CYS_Y6JyqqvsabXZX4gN8w4VDXJzV3shmJvONn0xEP-3RhE8F8DYjtT60sl0vwFLIefMPkrDE0xZZjY77exOUTzs6b3733OpuA1p5_UNhlFe9V027AV2Vp5b2F1c6WBeu2a9l6PGQW0KIuI74Jl0wFwW3ll1RXnfIhvK51Jg7yFkSqn71SXdums5-npbJVB0LAj9uNtqbzXUlIqgi8-Gd1NQqA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent"></div>
+<div class="absolute top-space-md left-space-md flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm uppercase tracking-wider">Europe Escapes</span>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-sm text-label-sm uppercase tracking-wider font-semibold">Concierge Visa</span>
+</div>
+<div class="absolute bottom-0 left-0 right-0 p-space-lg flex flex-col gap-1 text-on-primary">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-tertiary-fixed">Alpine Grandeur</span>
+<h3 class="font-headline-md text-headline-md font-semibold text-on-primary group-hover:text-tertiary-fixed transition-colors">Switzerland</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim/90 line-clamp-2 mt-1">
+              Glacier Express panoramic trains, crystal Lucerne lakes &amp; boutique mountainside chalets.
+            </p>
+<div class="pt-space-sm flex items-center justify-between">
+<span class="font-label-md text-label-md uppercase tracking-wider text-tertiary-fixed flex items-center gap-1">
+                Explore Destination <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">east</span>
+</span>
+<span class="font-body-sm text-body-sm text-primary-fixed-dim">From ₹1,48,000</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 5: Goa -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1">
+<div class="relative h-96 w-full overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-108" data-alt="Sunlit Portuguese colonial heritage villa in South Goa surrounded by swaying coconut palms, vintage wrought iron verandas, secluded turquoise beachfront, and warm golden afternoon light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDBLxu4VteGrmspShrlIQ_tOdNNMSK1oDU8BzbUYiRdAwwm-U7Y5kLh5B6ajWCCvDA917I4yis83pKXZrLvPvsso0H27EGgTZGZgR-eqj9NMJKPocEt2WhwK_6CDwioXexE6TQsNXLifXpEOeGGtI2Os-gCh071dqIx3qE-LLXcPtPpqSOAzYSf5ndu8eeycCFN3YvDqMtAYvhW3di-Y_fPaQ0tgGYfB1Tnxjv2Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent"></div>
+<div class="absolute top-space-md left-space-md flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm uppercase tracking-wider">Domestic Jewel</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-low/90 backdrop-blur text-secondary font-label-sm text-label-sm uppercase tracking-wider">Weekend Gateway</span>
+</div>
+<div class="absolute bottom-0 left-0 right-0 p-space-lg flex flex-col gap-1 text-on-primary">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-tertiary-fixed">Sun-Drenched Elegance</span>
+<h3 class="font-headline-md text-headline-md font-semibold text-on-primary group-hover:text-tertiary-fixed transition-colors">Goa</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim/90 line-clamp-2 mt-1">
+              Portuguese heritage estates, private pristine beach sanctuaries &amp; candlelit fine dining.
+            </p>
+<div class="pt-space-sm flex items-center justify-between">
+<span class="font-label-md text-label-md uppercase tracking-wider text-tertiary-fixed flex items-center gap-1">
+                Explore Destination <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">east</span>
+</span>
+<span class="font-body-sm text-body-sm text-primary-fixed-dim">From ₹21,500</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 6: Thailand -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1">
+<div class="relative h-96 w-full overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-108" data-alt="Secluded emerald lagoon in Phi Phi Islands Thailand with traditional wooden longtail boat moored on white powdery sands, towering limestone karst cliffs, and ultra-clear azure waters." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKbmmicOiPVBT2goxNN-UqtJUlAfHIIdAIH-Pzx6hl324aL4TT-m9BXpvAodMoEWOBYxixee810wtxeCtIvnIlqJ057O5g6wQgXOmmTa7Uoj3fFjonZ5d2GV-5QjWfV0fLj1Br94IXek6pN38PYRmaWZeedEl8IljtMoaJOy0rj9-4Gt10ihLhTkyQ5du6qd37NU-PZGr23yp8CmqBuPXsW5T3um-qnazPzjw_BA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent"></div>
+<div class="absolute top-space-md left-space-md flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm uppercase tracking-wider">International</span>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-sm text-label-sm uppercase tracking-wider font-semibold">Visa Free Entry</span>
+</div>
+<div class="absolute bottom-0 left-0 right-0 p-space-lg flex flex-col gap-1 text-on-primary">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-tertiary-fixed">Tropical Splendor</span>
+<h3 class="font-headline-md text-headline-md font-semibold text-on-primary group-hover:text-tertiary-fixed transition-colors">Thailand</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim/90 line-clamp-2 mt-1">
+              Phi Phi secluded lagoons, luxury private Phuket wellness retreats &amp; island catamaran sailing.
+            </p>
+<div class="pt-space-sm flex items-center justify-between">
+<span class="font-label-md text-label-md uppercase tracking-wider text-tertiary-fixed flex items-center gap-1">
+                Explore Destination <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">east</span>
+</span>
+<span class="font-body-sm text-body-sm text-primary-fixed-dim">From ₹29,999</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 3. FEATURED TOUR PACKAGES (Indian Travelers Budget Focus ₹20k–₹50k+)     -->
+<!-- ========================================================================= -->
+<section class="w-full bg-surface-container-low py-space-xl px-margin-mobile md:px-margin-tablet lg:px-margin" id="tour-packages">
+<div class="max-w-7xl mx-auto">
+<!-- Section Header with Curated Pricing Badge -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-lg">
+<div>
+<div class="flex items-center gap-space-xs text-tertiary-container mb-space-xs">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-md text-label-md uppercase tracking-widest font-semibold">Exceptional Value &amp; Luxury</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Handpicked Holidays for You</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1 max-w-2xl">
+            Bespoke domestic escapes and all-inclusive international gateways tailored for discerning Indian travelers.
+          </p>
+</div>
+<div class="inline-flex items-center gap-2 px-space-md py-space-xs rounded-full bg-surface-container-lowest shadow-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">*Sample rates shown per person on twin-sharing basis</span>
+</div>
+</div>
+<!-- 4 Package Cards Mosaic Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Package Card 1: Kashmir Escape (Budget Highlight ₹24,999) -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-md flex flex-col justify-between hover:shadow-xl transition-all duration-300 group">
+<div>
+<div class="relative h-56 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Traditional Kashmiri luxury cedar houseboat moored on tranquil Dal Lake Srinagar with snowcapped mountains in the background and velvet marigold flower garlands on the wooden deck." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa-fle1F7K74VEdOhH16HJVHKV7F0ChO7RT7d3Yg4PHZDwt9FvskGyMXMSK7B8Wn_ic2z00X3hZLStVW2HZVlpHpQj9p0T0z3NsG6baJfxljSr9WXd7etPQd4PrpnVoYRl9n11Qwg-pT4cTGJX2MgXE_LGuf1MxJEtCYy7adW1f37Ks9Djqg_9gv6I9V70W4_mfHhZiblDXL_CryuhdXkupz2CYG4QN2beHWUK9Q"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm tracking-wider uppercase font-semibold">
+                Best Seller
+              </span>
+<div class="absolute bottom-3 right-3 px-2.5 py-1 rounded-md bg-surface-container-lowest/90 backdrop-blur flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">4.9</span>
+<span class="font-label-sm text-label-sm text-secondary">(128)</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-2 text-secondary font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">schedule</span> 5D / 4N</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">pin_drop</span> Srinagar, Gulmarg, Pahalgam</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-primary mt-1">Kashmir Escape</h3>
+<!-- Inclusions Chips -->
+<div class="flex flex-col gap-1.5 my-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>
+<span>5-Star Houseboat &amp; Resort Stay</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>
+<span>Private Chauffeur &amp; Transfers</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>
+<span>Gulmarg Phase 1 Gondola Pass</span>
+</div>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0">
+<div class="pt-space-sm mb-space-sm flex items-baseline justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider block">Starting at</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">₹24,999</span>
+<span class="font-body-sm text-body-sm text-secondary"> / person</span>
+</div>
+</div>
+<button class="w-full py-2.5 rounded-lg bg-surface-container-low text-primary font-label-lg text-label-lg uppercase tracking-wider hover:bg-primary-container hover:text-on-primary transition-colors flex items-center justify-center gap-2">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Package Card 2: Bali Tropical Retreat (₹38,500) -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-md flex flex-col justify-between hover:shadow-xl transition-all duration-300 group">
+<div>
+<div class="relative h-56 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Exotic Bali luxury private villa infinity pool with romantic wicker basket floating breakfast of tropical dragonfruit, croissants, fresh juices, framed by lush frangipani blossoms." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2io9kCY_SNtUKFHluRhsr1NMqQnzpJPg_oWfKyJW4_4KtgCDaIrPpViK1dyfbXgsBHiX3n8TgyWLFNvLaCmVx_qI_7Ym_6Db41BGA8FcHKh6aGjQ3Q8tWyKUsrDY9QmQz3QGyDIk3FDjUrPlr0_Z5XhpeJnXfjUx8QYJbyxG5Zl9bp6XubkGk9CYJbPpDkC87s-jqipk66EzE6x5Y1Cljy487tjNMK_pK5jGTaQ"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-sm text-label-sm tracking-wider uppercase font-semibold">
+                Couples Pick
+              </span>
+<div class="absolute bottom-3 right-3 px-2.5 py-1 rounded-md bg-surface-container-lowest/90 backdrop-blur flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">4.95</span>
+<span class="font-label-sm text-label-sm text-secondary">(214)</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-2 text-secondary font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">schedule</span> 6D / 5N</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">pin_drop</span> Ubud &amp; Seminyak</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-primary mt-1">Bali Tropical Retreat</h3>
+<div class="flex flex-col gap-1.5 my-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>
+<span>Private Pool Villa Included</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>
+<span>Signature Floating Breakfast</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>
+<span>Nusa Penida Private Day Tour</span>
+</div>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0">
+<div class="pt-space-sm mb-space-sm flex items-baseline justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider block">Land Package from</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">₹38,500</span>
+<span class="font-body-sm text-body-sm text-secondary"> / person</span>
+</div>
+</div>
+<button class="w-full py-2.5 rounded-lg bg-surface-container-low text-primary font-label-lg text-label-lg uppercase tracking-wider hover:bg-primary-container hover:text-on-primary transition-colors flex items-center justify-center gap-2">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Package Card 3: Dubai Discovery (₹42,999) -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-md flex flex-col justify-between hover:shadow-xl transition-all duration-300 group">
+<div>
+<div class="relative h-56 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Luxury desert camp safari in Dubai at twilight with opulent low Arabian seating majlis, glowing brass lanterns, velvet cushions, and a pristine starry desert night." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdwAhwt0LZLOTHf-IsJJa0k1_PLxvvMur1OdczWAm0ifudQWbAcVmHhD8egdEnU-2mu77UJzzKjcsrB9h15G_y7V42gyuy0scfrE7f6vRFm2KJJ1LfbZpSp5DNX4oP_YlpbAE7dCnmB1PCjuWn79qYkWIePFHm0qUKttYkyKQLFgKe_uXwPjC_vIyg1s-9XUJi4sFu6KOu7WKiCxFV8bb5TNGAXWKBKHLYpHr7TA"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm tracking-wider uppercase font-semibold">
+                Family &amp; Friends
+              </span>
+<div class="absolute bottom-3 right-3 px-2.5 py-1 rounded-md bg-surface-container-lowest/90 backdrop-blur flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">4.88</span>
+<span class="font-label-sm text-label-sm text-secondary">(196)</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-2 text-secondary font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">schedule</span> 5D / 4N</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">pin_drop</span> Marina &amp; Downtown</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-primary mt-1">Dubai Discovery</h3>
+<div class="flex flex-col gap-1.5 my-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>
+<span>Premium Desert Safari &amp; BBQ</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>
+<span>Burj Khalifa Level 124 VIP Pass</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>
+<span>Marina Sunset Yacht Cruise</span>
+</div>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0">
+<div class="pt-space-sm mb-space-sm flex items-baseline justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider block">Starting at</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">₹42,999</span>
+<span class="font-body-sm text-body-sm text-secondary"> / person</span>
+</div>
+</div>
+<button class="w-full py-2.5 rounded-lg bg-surface-container-low text-primary font-label-lg text-label-lg uppercase tracking-wider hover:bg-primary-container hover:text-on-primary transition-colors flex items-center justify-center gap-2">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Package Card 4: Switzerland Alpine Journey (Ultra Luxury Feature) -->
+<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-md flex flex-col justify-between hover:shadow-xl transition-all duration-300 group">
+<div>
+<div class="relative h-56 w-full overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Magnificent panoramic view of Jungfraujoch Top of Europe in Switzerland with observation deck overlooking Aletsch Glacier in radiant sunshine, surrounded by towering snowy peaks." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3-kdyPEZSm4A32OwogYkYv4FIWELL2REH4C3D4wTfb7L_qtJJjk3cSH25WkrJ8x_tkvZTnDUnmXC-UyhBKKOTpIoOwepfYKGxQS_qk6_lwtY14PmIB-XwyqW0wyR-uBzXp4RzUyFSsSLmjsOJXoF_jvApAKOlr7DLkkSM4oQUekKlTYt-o9x4cP8msGIOhEcujfMR3miHJSuNZHuRxXECqgXs8fDF_UFI28QwyQ"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm tracking-wider uppercase font-semibold">
+                Signature Escape
+              </span>
+<div class="absolute bottom-3 right-3 px-2.5 py-1 rounded-md bg-surface-container-lowest/90 backdrop-blur flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px] text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">4.97</span>
+<span class="font-label-sm text-label-sm text-secondary">(84)</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center gap-2 text-secondary font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">schedule</span> 7D / 6N</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]">pin_drop</span> Zurich, Interlaken, Lucerne</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-primary mt-1">Switzerland Alpine</h3>
+<div class="flex flex-col gap-1.5 my-space-xs text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>
+<span>Swiss Travel First Class Pass</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>
+<span>Jungfraujoch Mountain Excursion</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary-container">check_circle</span>
+<span>Scenic GoldenPass Express Ride</span>
+</div>
+</div>
+</div>
+</div>
+<div class="p-space-md pt-0">
+<div class="pt-space-sm mb-space-sm flex items-baseline justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider block">Seasonal Offer</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">₹1,48,000</span>
+<span class="font-body-sm text-body-sm text-secondary"> / person</span>
+</div>
+</div>
+<button class="w-full py-2.5 rounded-lg bg-surface-container-low text-primary font-label-lg text-label-lg uppercase tracking-wider hover:bg-primary-container hover:text-on-primary transition-colors flex items-center justify-center gap-2">
+<span>View Details</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 4. TRAVEL EXPERIENCES (TRAVEL YOUR WAY)                                   -->
+<!-- ========================================================================= -->
+<section class="w-full px-margin-mobile md:px-margin-tablet lg:px-margin py-space-xl">
+<div class="max-w-7xl mx-auto">
+<div class="text-center max-w-2xl mx-auto mb-space-xl">
+<div class="inline-flex items-center gap-space-xs text-tertiary-container mb-space-xs">
+<span class="material-symbols-outlined text-[20px]">filter_vintage</span>
+<span class="font-label-md text-label-md uppercase tracking-widest font-semibold">Tailored Lifestyles</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Travel Your Way</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1">
+          Whether you crave private romance, enriching multigenerational holidays, or thrilling exploration, our curators design around your rhythm.
+        </p>
+</div>
+<!-- 4 Experience Archetypes Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Experience 1: Honeymoon -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container shadow-sm hover:shadow-lg transition-all duration-300">
+<div class="relative h-96 w-full">
+<img class="w-full h-full object-cover group-hover:scale-108 transition-transform duration-700 ease-out" data-alt="Intimate candlelit beach dinner setup at dusk with flower petals, overwater villa background in the Maldives, gentle ocean tides, and warm golden lantern glow." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBirzwzlUzKfwBfsPOvRI0dyz-4k-b7hNUfcvU5h-kRLMC7YYstmveizb3VX2PehvMojFl0osypwK1_9pLXFdxG4M164KAkjQDk9XY8-J3hWdp41-CUCKFB5w4ST5jgjcE8MdeShjqSuWYACflrzQ-umXH0QWbRDjpFMo-TkLYfwPLnCBnHn-6_GLPIPYKW5MqEbAHDH5N614vxX4GBAtvZ0sCbAvr2UuHcFrfMWA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/50 to-transparent"></div>
+<div class="absolute inset-0 p-space-md flex flex-col justify-end text-on-primary">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/20 backdrop-blur flex items-center justify-center mb-space-xs">
+<span class="material-symbols-outlined text-[20px] text-tertiary-fixed">favorite</span>
+</div>
+<h3 class="font-headline-md text-headline-md font-semibold text-on-primary">Honeymoon</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim/90 mt-1 mb-space-sm">
+                Intimate candlelit beach dinners, secluded overwater villas &amp; romantic couple spas.
+              </p>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md uppercase tracking-wider text-tertiary-fixed hover:text-on-primary transition-colors" href="#">
+<span>Explore Honeymoons</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Experience 2: Family Holidays -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container shadow-sm hover:shadow-lg transition-all duration-300">
+<div class="relative h-96 w-full">
+<img class="w-full h-full object-cover group-hover:scale-108 transition-transform duration-700 ease-out" data-alt="Happy Indian family enjoying a scenic private gondola cable car ride over pine-covered Swiss alpine valleys, smiling together in warm luxury casual winter attire." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRk8fsNKQUhz94IMgHvCOPtWSeuuI2oBRgk5Z9iTrrVm5gwL9zlKdXaLLg1lw4VtpEe_5U6IqcgKQST3IdyBfggmvUKMVmpg6L0EYxl-n520sPM18N-brk4e-KyU_tV-70EkiJ1n1tucErk4d2ni_3kodid7XHYG2kT5jx0CQkyefaRXCMAgOQIsuxh9kn0dXWV0HN2tDJDoeFK8f0d3YlICRh1QWbT3zUlthDrA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/50 to-transparent"></div>
+<div class="absolute inset-0 p-space-md flex flex-col justify-end text-on-primary">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/20 backdrop-blur flex items-center justify-center mb-space-xs">
+<span class="material-symbols-outlined text-[20px] text-tertiary-fixed">diversity_3</span>
+</div>
+<h3 class="font-headline-md text-headline-md font-semibold text-on-primary">Family Holidays</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim/90 mt-1 mb-space-sm">
+                Child-friendly luxury resorts, private chauffeurs, dietary preferences &amp; multi-gen ease.
+              </p>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md uppercase tracking-wider text-tertiary-fixed hover:text-on-primary transition-colors" href="#">
+<span>Explore Family Trips</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Experience 3: Adventure Trips -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container shadow-sm hover:shadow-lg transition-all duration-300">
+<div class="relative h-96 w-full">
+<img class="w-full h-full object-cover group-hover:scale-108 transition-transform duration-700 ease-out" data-alt="Daring luxury adventure scene of golden 4x4 dune bashing vehicle splashing golden desert sands under Arabian sunset, juxtaposed with clear high altitude mountain landscapes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABmi0aiK3GrtdvmtPOCdyGCZg7fUo89X0D-XOuURR3OejCY24zBEQgaEGQ4-QkJM6E4Sb7qhJ90BbBfFbLuB-GHtA7fHOtB5JQuWVrw9IQAbN-kgG_s8yMngHiM_rcgg-kdz5_4pRWKIqvDPfR1DcTA3HGpJeD4XwqxrhQOB6kw-AaOej16jQ-4lAw6lCHJPVd-RgZdKCwlTLKcgRD9pzeaNb6kU8337yX6JW4sA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/50 to-transparent"></div>
+<div class="absolute inset-0 p-space-md flex flex-col justify-end text-on-primary">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/20 backdrop-blur flex items-center justify-center mb-space-xs">
+<span class="material-symbols-outlined text-[20px] text-tertiary-fixed">downhill_skiing</span>
+</div>
+<h3 class="font-headline-md text-headline-md font-semibold text-on-primary">Adventure Trips</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim/90 mt-1 mb-space-sm">
+                High-altitude Himalayan treks, scuba diving reef expeditions &amp; exhilarating desert safaris.
+              </p>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md uppercase tracking-wider text-tertiary-fixed hover:text-on-primary transition-colors" href="#">
+<span>Explore Adventure</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Experience 4: Cultural Experiences -->
+<div class="group relative rounded-2xl overflow-hidden bg-surface-container shadow-sm hover:shadow-lg transition-all duration-300">
+<div class="relative h-96 w-full">
+<img class="w-full h-full object-cover group-hover:scale-108 transition-transform duration-700 ease-out" data-alt="Rajasthan royal palace courtyard at night illuminated by hundreds of floating oil diyas, intricate carved marble arches, royal peacocks, and private classical sitar recital setup." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2x4lqas4L5hD5-y3bt9HlSR9gcMkEgKQa1JvI6tQhXsBlr5LfQVv0j32VADWlRqnuHvaqPmeWdxoTjinR4aBBpJeItamSX-3FYYhsK3zGy8BdL59arCA_Jo64gw5t0LBr8iCboDUTGCRx61xB4uis4JoH6fNlVIO58w-dSSPX_x2_0MQrjwijoI3uBTlR2FvXd5N6iCF_svfq4N23fqVnWgTxeK--Ise-YM-Z6g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/50 to-transparent"></div>
+<div class="absolute inset-0 p-space-md flex flex-col justify-end text-on-primary">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest/20 backdrop-blur flex items-center justify-center mb-space-xs">
+<span class="material-symbols-outlined text-[20px] text-tertiary-fixed">temple_hindu</span>
+</div>
+<h3 class="font-headline-md text-headline-md font-semibold text-on-primary">Cultural Immersion</h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim/90 mt-1 mb-space-sm">
+                Maharaja palace stays, private culinary royal walks &amp; curated historical architectural tours.
+              </p>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md uppercase tracking-wider text-tertiary-fixed hover:text-on-primary transition-colors" href="#">
+<span>Explore Heritage</span>
+<span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 5. WHY CHOOSE US (TRUST & ASSURANCE)                                      -->
+<!-- ========================================================================= -->
+<section class="w-full bg-surface-container-low py-space-xl px-margin-mobile md:px-margin-tablet lg:px-margin">
+<div class="max-w-7xl mx-auto">
+<div class="text-center max-w-xl mx-auto mb-space-xl">
+<span class="font-label-md text-label-md uppercase tracking-widest font-semibold text-tertiary-container block mb-space-xs">The Royal Verve Standard</span>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Why Discerning Travelers Choose Us</h2>
+</div>
+<!-- 4 Pillars Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Pillar 1 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed/30 flex items-center justify-center text-tertiary-container">
+<span class="material-symbols-outlined text-[28px]">verified_user</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-primary">Carefully Curated Packages</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Every hotel, luxury houseboat, and private villa is personally inspected to meet stringent luxury, safety, and hygiene standards.
+          </p>
+</div>
+<!-- Pillar 2 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed/30 flex items-center justify-center text-tertiary-container">
+<span class="material-symbols-outlined text-[28px]">payments</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-primary">Transparent Pricing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Zero hidden surcharges. All quotes are denominated clearly in INR with comprehensive breakdown of taxes, permits, and inclusions.
+          </p>
+</div>
+<!-- Pillar 3 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed/30 flex items-center justify-center text-tertiary-container">
+<span class="material-symbols-outlined text-[28px]">support_agent</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-primary">Dedicated Travel Support</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Round-the-clock on-ground concierge support via direct phone and WhatsApp, ensuring seamless transfers and instant peace of mind.
+          </p>
+</div>
+<!-- Pillar 4 -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col gap-space-sm hover:shadow-md transition-shadow">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed/30 flex items-center justify-center text-tertiary-container">
+<span class="material-symbols-outlined text-[28px]">tune</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-primary">Personalized Planning</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            From Jain culinary arrangements to accessible transport for senior parents, our holiday designers fine-tune every detail to you.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 6. CUSTOMER TESTIMONIALS (STORIES FROM HAPPY TRAVELERS)                  -->
+<!-- ========================================================================= -->
+<section class="w-full px-margin-mobile md:px-margin-tablet lg:px-margin py-space-xl">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md mb-space-xl">
+<div>
+<div class="flex items-center gap-space-xs text-tertiary-container mb-space-xs">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">hotel_class</span>
+<span class="font-label-md text-label-md uppercase tracking-widest font-semibold">Traveler Memoirs</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Stories from Happy Travelers</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1">
+            Real impressions from couples, families, and globetrotters who explored the world with Royal Verve.
+          </p>
+</div>
+<span class="font-body-sm text-body-sm text-secondary italic">*Sample reviews from our verified traveler community</span>
+</div>
+<!-- 3 Testimonial Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Review 1: Bali -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<!-- Star Rating -->
+<div class="flex items-center gap-1 text-tertiary-fixed-dim mb-space-sm">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<!-- Review Text -->
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed mb-space-md">
+              “Our honeymoon in Ubud was magical. The private villa and sunrise floating breakfast arranged by Royal Verve was flawless. The driver Made was so gracious and made our week unforgettable.”
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-sm">
+                AS
+              </div>
+<div>
+<h4 class="font-headline-sm text-[16px] font-semibold text-primary leading-tight">Aarav &amp; Meera Sharma</h4>
+<span class="font-body-sm text-body-sm text-secondary">Mumbai • Bali Honeymoon</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-low text-primary-container font-label-sm text-label-sm uppercase tracking-wider font-semibold">Verified</span>
+</div>
+</div>
+<!-- Review 2: Kashmir -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-tertiary-fixed-dim mb-space-sm">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed mb-space-md">
+              “Travelling with senior parents to Gulmarg felt effortless. The dedicated Innova driver and houseboat concierge at Srinagar were exceptionally warm, respectful, and anticipated every need.”
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-sm">
+                VR
+              </div>
+<div>
+<h4 class="font-headline-sm text-[16px] font-semibold text-primary leading-tight">Vikramaditya Rao</h4>
+<span class="font-body-sm text-body-sm text-secondary">Bengaluru • Kashmir Family Trip</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-low text-primary-container font-label-sm text-label-sm uppercase tracking-wider font-semibold">Verified</span>
+</div>
+</div>
+<!-- Review 3: Dubai -->
+<div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1 text-tertiary-fixed-dim mb-space-sm">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic leading-relaxed mb-space-md">
+              “Everything was timed to perfection, from the airport VIP arrival to the private sunset yacht in Dubai Marina. Their team in Delhi monitored our itinerary live on WhatsApp!”
+            </p>
+</div>
+<div class="pt-space-md flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-sm">
+                AD
+              </div>
+<div>
+<h4 class="font-headline-sm text-[16px] font-semibold text-primary leading-tight">Ananya Deshmukh</h4>
+<span class="font-body-sm text-body-sm text-secondary">Delhi NCR • Dubai Luxury</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-low text-primary-container font-label-sm text-label-sm uppercase tracking-wider font-semibold">Verified</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ========================================================================= -->
+<!-- 7. FINAL HIGH IMPACT CTA BANNER                                          -->
+<!-- ========================================================================= -->
+<section class="w-full px-margin-mobile md:px-margin-tablet lg:px-margin pb-20">
+<div class="max-w-7xl mx-auto rounded-3xl bg-primary text-on-primary relative overflow-hidden p-space-lg md:p-space-xl shadow-2xl">
+<!-- Ornamental Background Compass Motif -->
+<div class="absolute -right-20 -bottom-24 w-96 h-96 opacity-10 pointer-events-none text-tertiary-fixed">
+<svg class="w-full h-full" fill="currentColor" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="none" r="45" stroke="currentColor" stroke-width="1.5"></circle>
+<circle cx="50" cy="50" fill="none" r="38" stroke="currentColor" stroke-dasharray="2 3" stroke-width="0.8"></circle>
+<polygon points="50,5 54,42 95,50 54,58 50,95 46,58 5,50 46,42"></polygon>
+</svg>
+</div>
+<div class="relative z-10 max-w-2xl flex flex-col items-start gap-space-md">
+<div class="inline-flex items-center gap-space-xs px-3 py-1 rounded-full bg-surface-container-lowest/10 backdrop-blur">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed">calendar_add_on</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary-fixed">Start Crafting Your Itinerary</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-primary font-semibold tracking-tight">
+          Your Next Adventure <span class="italic font-normal text-tertiary-fixed">Starts Here</span>
+</h2>
+<p class="font-body-lg text-body-lg text-primary-fixed-dim/90">
+          Tell us what inspires you. We’ll help you plan a journey worth remembering with our dedicated holiday curators, bespoke accommodation reserves, and private flight concierge.
+        </p>
+<!-- CTA Buttons & Contact Hotlines -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs w-full sm:w-auto">
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm px-space-lg py-space-sm rounded-lg bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-lg text-label-lg tracking-wider uppercase transition-all duration-300 hover:brightness-105 hover:shadow-lg hover:shadow-tertiary-fixed-dim/20">
+<span>Plan My Trip</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-space-sm px-space-md py-space-sm rounded-lg bg-surface-container-lowest/10 backdrop-blur text-on-primary font-label-lg text-label-lg tracking-wider uppercase hover:bg-surface-container-lowest/20 transition-colors" href="tel:18007692587">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed">call</span>
+<span>+91 1800-ROYAL-TRIP</span>
+</a>
+</div>
+<div class="flex items-center gap-space-md text-primary-fixed-dim/70 font-body-sm text-body-sm pt-space-xs">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[15px] text-tertiary-fixed-dim">lock</span> 100% Secure &amp; Private</span>
+<span>•</span>
+<span>Complimentary Itinerary Consultation</span>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-primary text-on-primary pt-space-xl pb-space-lg"><div class="w-full px-margin-mobile md:px-margin-tablet lg:px-margin"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter mb-space-xl"><div class="lg:col-span-4 flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[28px] text-tertiary-fixed">diamond</span><span class="font-headline-md text-headline-md tracking-wider text-tertiary-fixed">ROYAL VERVE</span></div><p class="font-body-md text-body-md text-primary-fixed-dim/80 pr-space-lg">Curating bespoke journeys, luxury holidays, and handcrafted expeditions across India and the globe.</p><div class="flex items-center gap-space-md mt-space-sm"><a class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-primary-fixed hover:bg-tertiary-container transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">public</span></a><a class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-primary-fixed hover:bg-tertiary-container transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">travel_explore</span></a><a class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center text-primary-fixed hover:bg-tertiary-container transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">photo_camera</span></a></div></div><div class="lg:col-span-2 flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg uppercase tracking-widest text-tertiary-fixed">Quick Links</span><nav class="flex flex-col gap-space-xs"><a class="font-body-sm text-body-sm text-primary-fixed-dim/80 hover:text-on-primary transition-colors" data-path="home" href="#">Home</a><a class="font-body-sm text-body-sm text-primary-fixed-dim/80 hover:text-on-primary transition-colors" data-path="destinations" href="#">Destinations</a><a class="font-body-sm text-body-sm text-primary-fixed-dim/80 hover:text-on-primary transition-colors" data-path="tour-packages" href="#">Tour Packages</a><a class="font-body-sm text-body-sm text-primary-fixed-dim/80 hover:text-on-primary transition-colors" data-path="experiences" href="#">Experiences</a><a class="font-body-sm text-body-sm text-primary-fixed-dim/80 hover:text-on-primary transition-colors" data-path="about-us" href="#">About Us</a></nav></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg uppercase tracking-widest text-tertiary-fixed">Curated Escapes</span><ul class="flex flex-col gap-space-xs"><li class="font-body-sm text-body-sm text-primary-fixed-dim/80 hover:text-on-primary transition-colors cursor-pointer">Kashmir Valleys &amp; Palaces</li><li class="font-body-sm text-body-sm text-primary-fixed-dim/80 hover:text-on-primary transition-colors cursor-pointer">Bali Sanctuary Villas</li><li class="font-body-sm text-body-sm text-primary-fixed-dim/80 hover:text-on-primary transition-colors cursor-pointer">Dubai Sovereign Dunes</li><li class="font-body-sm text-body-sm text-primary-fixed-dim/80 hover:text-on-primary transition-colors cursor-pointer">Switzerland Alpine Chalets</li><li class="font-body-sm text-body-sm text-primary-fixed-dim/80 hover:text-on-primary transition-colors cursor-pointer">Goa Heritage Mansions</li><li class="font-body-sm text-body-sm text-primary-fixed-dim/80 hover:text-on-primary transition-colors cursor-pointer">Thailand Archipelago Charters</li></ul></div><div class="lg:col-span-3 flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg uppercase tracking-widest text-tertiary-fixed">Concierge Office</span><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-primary-fixed-dim/80"><p class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim">location_on</span>Diplomatic Enclave, Chanakyapuri, New Delhi</p><p class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim">call</span>+91 (0) 11 4892 0000</p><p class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim">mail</span>concierge@royalverve.com</p></div></div></div><div class="pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-md"><span class="font-body-sm text-body-sm text-primary-fixed-dim/60">© 2024 Royal Verve Luxury Travel. All rights reserved. Handcrafted in India.</span><div class="flex items-center gap-space-lg"><a class="font-body-sm text-body-sm text-primary-fixed-dim/60 hover:text-on-primary transition-colors" href="#">Privacy Policy</a><a class="font-body-sm text-body-sm text-primary-fixed-dim/60 hover:text-on-primary transition-colors" href="#">Terms of Service</a><a class="font-body-sm text-body-sm text-primary-fixed-dim/60 hover:text-on-primary transition-colors" href="#">Bespoke Charter Terms</a></div></div></div></footer></body></html>
