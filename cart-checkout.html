@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>Your Cart &amp; Checkout — Royal Verve</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}.nav-underline-anim{position:relative;}.nav-underline-anim::after{content:'';position:absolute;width:0;height:1px;bottom:-4px;left:0;background-color:#fdb96a;transition:width 0.3s cubic-bezier(0.16,1,0.3,1);}.nav-underline-anim:hover::after{width:100%;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 400,'GRAD' 0,'opsz' 24;vertical-align:middle}input[type="date"]::-webkit-calendar-picker-indicator{filter:invert(1) opacity(.6);cursor:pointer}.fade-in{animation:fadeIn .4s ease both}@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}.spinner{width:16px;height:16px;border:2px solid rgba(72,41,0,.25);border-top-color:#482900;border-radius:50%;animation:spin .7s linear infinite;display:inline-block}@keyframes spin{to{transform:rotate(360deg)}}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-surface-variant":"#c1c8c5","outline-variant":"#414846","on-tertiary-container":"#b67c33","surface":"#0b1513","surface-dim":"#0b1513","secondary-fixed-dim":"#fdb96a","tertiary-container":"#321c00","on-secondary-container":"#ffc27d","inverse-on-surface":"#28332f","tertiary-fixed":"#ffddba","on-primary":"#123631","primary-fixed-dim":"#a9cec6","secondary-container":"#7d4c01","surface-container-high":"#222c29","on-primary-fixed-variant":"#2a4d47","on-error":"#690005","surface-tint":"#a9cec6","on-tertiary-fixed-variant":"#673d00","on-secondary-fixed":"#2b1700","inverse-primary":"#42655e","on-background":"#dae5e0","surface-container-lowest":"#07100d","error":"#ffb4ab","primary":"#a9cec6","on-secondary":"#482900","error-container":"#93000a","outline":"#8b9290","on-secondary-fixed-variant":"#673d00","on-error-container":"#ffdad6","on-tertiary-fixed":"#2b1700","tertiary-fixed-dim":"#fdb96a","primary-container":"#002621","surface-container-low":"#141e1b","surface-bright":"#313b38","on-primary-container":"#6c8f88","on-primary-fixed":"#00201c","secondary":"#fdb96a","surface-container-highest":"#2d3734","secondary-fixed":"#ffddba","tertiary":"#fdb96a","surface-variant":"#2d3734","on-surface":"#dae5e0","background":"#0b1513","primary-fixed":"#c5eae2","surface-container":"#18221f","on-tertiary":"#482a00","inverse-surface":"#dae5e0"},borderRadius:{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},spacing:{"space-xl":"3rem","space-lg":"1.75rem","gutter":"1.5rem","margin":"4rem","space-md":"1rem","space-xs":"0.25rem","space-sm":"0.5rem","gutter-mobile":"1rem","margin-tablet":"2rem","margin-mobile":"1.25rem"},fontFamily:{"label-md":["Inter"],"headline-md":["Playfair Display"],"headline-md-mobile":["Playfair Display"],"label-caps":["Inter"],"body-lg":["Inter"],"body-md":["Inter"],"headline-lg":["Playfair Display"],"display-hero":["Playfair Display"],"editorial-accent":["Playfair Display"],"display-hero-mobile":["Playfair Display"],"body-sm":["Inter"],"headline-lg-mobile":["Playfair Display"],"headline-sm":["Playfair Display"]},fontSize:{"label-md":["14px",{lineHeight:"20px",letterSpacing:"0.02em",fontWeight:"500"}],"headline-md":["36px",{lineHeight:"44px",letterSpacing:"0em",fontWeight:"400"}],"headline-md-mobile":["26px",{lineHeight:"34px",letterSpacing:"0em",fontWeight:"400"}],"label-caps":["11px",{lineHeight:"16px",letterSpacing:"0.15em",fontWeight:"600"}],"body-lg":["18px",{lineHeight:"28px",letterSpacing:"0.01em",fontWeight:"300"}],"body-md":["15px",{lineHeight:"24px",letterSpacing:"0em",fontWeight:"400"}],"headline-lg":["48px",{lineHeight:"56px",letterSpacing:"-0.01em",fontWeight:"400"}],"display-hero":["72px",{lineHeight:"80px",letterSpacing:"-0.02em",fontWeight:"400"}],"editorial-accent":["28px",{lineHeight:"36px",letterSpacing:"0.02em",fontWeight:"400"}],"display-hero-mobile":["40px",{lineHeight:"48px",letterSpacing:"-0.01em",fontWeight:"400"}],"body-sm":["13px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"400"}],"headline-lg-mobile":["32px",{lineHeight:"40px",letterSpacing:"0em",fontWeight:"400"}],"headline-sm":["24px",{lineHeight:"32px",letterSpacing:"0em",fontWeight:"600"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-secondary/30 selection:text-secondary">
+
+<!-- ══════════════════ HEADER ══════════════════ -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-primary-container/85 backdrop-blur-2xl shadow-[0_12px_32px_-8px_rgba(0,15,13,0.7)]">
+  <div class="h-20 w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin-tablet xl:px-margin flex items-center justify-between gap-space-md">
+    <div class="flex items-center gap-space-lg">
+      <a class="flex items-center gap-space-sm group text-decoration-none" href="index.html">
+        <span class="material-symbols-outlined text-secondary text-[26px] transition-transform duration-700 ease-out group-hover:rotate-90">explore</span>
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-headline-sm tracking-wider text-on-surface leading-none group-hover:text-secondary transition-colors">ROYAL VERVE</span>
+          <span class="font-label-caps text-label-caps text-primary tracking-[0.25em] uppercase text-[9px] mt-0.5">Ultra-Luxury Curations</span>
+        </div>
+      </a>
+    </div>
+    <nav class="hidden xl:flex items-center gap-space-lg">
+      <a class="nav-underline-anim font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-1" href="index.html">Home</a>
+      <a class="nav-underline-anim font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-1" href="index.html#destinations">Destinations</a>
+      <a class="nav-underline-anim font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-1" href="index.html#packages">Tour Packages</a>
+      <a class="nav-underline-anim font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors py-1" href="index.html#experiences">Experiences</a>
+    </nav>
+    <div class="flex items-center gap-space-md lg:gap-space-lg">
+      <div class="hidden md:flex flex-col items-end text-right">
+        <span class="font-label-caps text-label-caps text-primary tracking-[0.18em] uppercase text-[10px]">Concierge Private Line</span>
+        <a class="font-body-sm text-body-sm text-secondary hover:text-secondary-fixed transition-colors" href="tel:+911145892000">+91 (11) 4589 2000</a>
+      </div>
+      <a href="cart-checkout.html" class="relative inline-flex items-center justify-center w-10 h-10 text-secondary hover:text-secondary-fixed transition-colors">
+        <span class="material-symbols-outlined text-[24px]">shopping_bag</span>
+        <span id="headerCartCount" class="absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 flex items-center justify-center rounded-full bg-secondary text-on-secondary font-label-caps text-[10px] font-bold">3</span>
+      </a>
+      <img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_0_12px_rgba(0,0,0,0.5)]" src="https://lh3.googleusercontent.com/aida/ALJJyrA-X-G_D0jzyVwXhER__bKfNu3PHnfPJrQGfV0SztHwBq2Nqkcjdre7o3Zhi0is87BO3yMwTDZL1zmsXwJC7Ge0_N-fjjOTowLzYet-yO_MGHu0vg-O-MuzukiQw6Q5uhxHkZCiPz5sYnmxsuM2DMaHg5gXYdCuCSqCWkUFOnvB2GX6Po_HI4i8Lk3-fzH64ZZRxCkiQAIia9L-tBiVq0j1SXG38e-F6ZN6tlxiR-Y"/>
+    </div>
+  </div>
+</header>
+
+<main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]">
+<div class="flex flex-col w-full relative selection:bg-secondary/30 selection:text-secondary">
+
+<!-- ══════════════════ PAGE HEAD ══════════════════ -->
+<section class="w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin-tablet xl:px-margin pt-space-lg pb-space-md">
+  <nav class="flex items-center gap-2 font-label-caps text-label-caps text-primary/80 uppercase tracking-[0.18em] mb-space-md text-[10px]">
+    <a href="index.html" class="hover:text-secondary transition-colors">Home</a>
+    <span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+    <span class="text-secondary">Your Cart</span>
+  </nav>
+
+  <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+    <div>
+      <div class="flex items-center gap-2 mb-2">
+        <span class="material-symbols-outlined text-secondary text-[18px]">shopping_bag</span>
+        <span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.22em] text-[11px]">Review Your Selection</span>
+      </div>
+      <h1 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface tracking-tight">
+        Your Journey <span class="italic font-editorial-accent text-secondary font-normal">Cart</span>
+      </h1>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-2 font-light">Adjust travellers, remove add-ons, then proceed to secure checkout.</p>
+    </div>
+    <a href="index.html#packages" class="inline-flex items-center gap-2 font-label-md text-label-md text-primary hover:text-secondary uppercase tracking-widest transition-colors group">
+      <span class="material-symbols-outlined text-[18px] transition-transform duration-300 group-hover:-translate-x-1">arrow_back</span>
+      <span>Continue Browsing</span>
+    </a>
+  </div>
+</section>
+
+<!-- ══════════════════ CART + SUMMARY ══════════════════ -->
+<section class="w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin-tablet xl:px-margin pb-space-xl">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md lg:gap-space-lg">
+
+    <!-- ───────── LEFT: CART ITEMS ───────── -->
+    <div class="lg:col-span-8 flex flex-col gap-space-md" id="cartItems">
+
+      <!-- Item 1: Main Package -->
+      <article class="cart-item bg-surface-container-low border border-outline-variant/20 shadow-[0_16px_36px_-8px_rgba(0,15,13,0.7)] flex flex-col sm:flex-row overflow-hidden" data-price="24999" data-qty="2" data-name="Kashmir Royal Escape">
+        <div class="relative w-full sm:w-44 h-40 sm:h-auto shrink-0 overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnd8-4oFCdXgrdS85Szj2_vqR1fA-EF878Rs_AQCvG3gu58_SfmUqTBl98hXsNFpZ6_hnx9DVD3QXQG_x37EXU-KrHxHITsaqEkNcnpfHgDkQLstjmJomx_QVRrK7VTJANkUjR9Qk7L9nezDAaUDoh0pqQKGn_frh85O2nvhs2QkBdwEUgMOnnYj4eOTINOih0WcvZLc9wrtmRSpouMwnWqB7QLSORSc_4AHzYNg" alt="Kashmir Royal Escape — Dal Lake houseboat" class="w-full h-full object-cover"/>
+          <span class="absolute top-2 left-2 px-2 py-0.5 bg-secondary text-on-secondary font-label-caps text-label-caps text-[9px] uppercase tracking-wider font-semibold">Best Seller</span>
+        </div>
+        <div class="flex-1 p-space-md flex flex-col justify-between gap-space-sm">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <span class="font-label-caps text-label-caps text-primary text-[10px] tracking-widest uppercase">5 Days / 4 Nights</span>
+              <h3 class="font-headline-sm text-[20px] text-on-surface leading-tight">Kashmir Royal Escape</h3>
+              <p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Srinagar · Gulmarg · Pahalgam · 5-star heritage houseboat</p>
+            </div>
+            <button type="button" class="remove-item shrink-0 w-8 h-8 flex items-center justify-center text-on-surface-variant hover:text-[#ffb4ab] transition-colors" aria-label="Remove item">
+              <span class="material-symbols-outlined text-[20px]">delete</span>
+            </button>
+          </div>
+          <div class="flex flex-wrap items-end justify-between gap-3">
+            <div class="flex items-center gap-1">
+              <button type="button" data-qty-btn="-1" class="w-8 h-8 flex items-center justify-center bg-surface-container hover:bg-secondary hover:text-on-secondary text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-[16px]">remove</span>
+              </button>
+              <span class="qty-value w-9 text-center font-body-md text-body-md text-on-surface font-semibold">2</span>
+              <button type="button" data-qty-btn="1" class="w-8 h-8 flex items-center justify-center bg-surface-container hover:bg-secondary hover:text-on-secondary text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-[16px]">add</span>
+              </button>
+              <span class="font-body-sm text-body-sm text-on-surface-variant ml-2">travellers</span>
+            </div>
+            <div class="text-right">
+              <p class="line-total font-headline-sm text-[20px] text-secondary">₹49,998</p>
+              <p class="font-body-sm text-body-sm text-on-surface-variant">₹24,999 each</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 2: Add-on -->
+      <article class="cart-item bg-surface-container-low border border-outline-variant/20 shadow-[0_16px_36px_-8px_rgba(0,15,13,0.7)] flex flex-col sm:flex-row overflow-hidden" data-price="4500" data-qty="1" data-name="Candlelight Shikara Dinner">
+        <div class="relative w-full sm:w-44 h-32 sm:h-auto shrink-0 overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAySINYpKQgiwnvEdG8BLztOqs1Vz9xnl3dsW5jRp3RAAaykWWXNNtdsL2mlUaunFrcNgh3V2ygxBiu4Pr0vkla3L450bbQiaaBukBwb4eS4ODXw0jLZfNhFNfWZqteWJVyLmefMCMVPCGjJupieY244BeJWH3MDaXlqEE20FajhsGh5A5L3wRkZGO_XW0CSw9Dn8raIVHf-mR8tpEc-bay55EDdyd5rMRyKW6-RQ" alt="Candlelight Shikara Dinner" class="w-full h-full object-cover"/>
+          <span class="absolute top-2 left-2 px-2 py-0.5 bg-surface-container-high text-primary-fixed font-label-caps text-label-caps text-[9px] uppercase tracking-wider font-semibold">Add-On</span>
+        </div>
+        <div class="flex-1 p-space-md flex flex-col justify-between gap-space-sm">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <span class="font-label-caps text-label-caps text-primary text-[10px] tracking-widest uppercase">Private Experience</span>
+              <h3 class="font-headline-sm text-[20px] text-on-surface leading-tight">Candlelight Shikara Dinner</h3>
+              <p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Brass lanterns, Wazwan tasting menu, floating on Dal Lake at dusk</p>
+            </div>
+            <button type="button" class="remove-item shrink-0 w-8 h-8 flex items-center justify-center text-on-surface-variant hover:text-[#ffb4ab] transition-colors" aria-label="Remove item">
+              <span class="material-symbols-outlined text-[20px]">delete</span>
+            </button>
+          </div>
+          <div class="flex flex-wrap items-end justify-between gap-3">
+            <div class="flex items-center gap-1">
+              <button type="button" data-qty-btn="-1" class="w-8 h-8 flex items-center justify-center bg-surface-container hover:bg-secondary hover:text-on-secondary text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-[16px]">remove</span>
+              </button>
+              <span class="qty-value w-9 text-center font-body-md text-body-md text-on-surface font-semibold">1</span>
+              <button type="button" data-qty-btn="1" class="w-8 h-8 flex items-center justify-center bg-surface-container hover:bg-secondary hover:text-on-secondary text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-[16px]">add</span>
+              </button>
+              <span class="font-body-sm text-body-sm text-on-surface-variant ml-2">experience</span>
+            </div>
+            <div class="text-right">
+              <p class="line-total font-headline-sm text-[20px] text-secondary">₹4,500</p>
+              <p class="font-body-sm text-body-sm text-on-surface-variant">₹4,500 each</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 3: Add-on -->
+      <article class="cart-item bg-surface-container-low border border-outline-variant/20 shadow-[0_16px_36px_-8px_rgba(0,15,13,0.7)] flex flex-col sm:flex-row overflow-hidden" data-price="2800" data-qty="1" data-name="Gulmarg Gondola Phase II">
+        <div class="relative w-full sm:w-44 h-32 sm:h-auto shrink-0 overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgJxDZojz0Ht7XfE4UJPTz6hPU_oWeImtLpTQh_-RPqQbFvrXuDayq_yrjlVDPUyEPRppo4_7nPPDrhBBT8VubJags9SwoJ-5QbR-15kb9Qvgi9KJWb6K2S8atd-g7DGPvJKiIkg52g3IQNo0YbCluGu1C8gjlUCpeiHGO4pXuLuquwvjXjmaAC8PgfXm5nlk8oFX2a86gjtZoLW2Een9FuBlWsaubZq-reEEAlw" alt="Gulmarg Gondola Phase II" class="w-full h-full object-cover"/>
+          <span class="absolute top-2 left-2 px-2 py-0.5 bg-surface-container-high text-primary-fixed font-label-caps text-label-caps text-[9px] uppercase tracking-wider font-semibold">Add-On</span>
+        </div>
+        <div class="flex-1 p-space-md flex flex-col justify-between gap-space-sm">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <span class="font-label-caps text-label-caps text-primary text-[10px] tracking-widest uppercase">Mountain Upgrade</span>
+              <h3 class="font-headline-sm text-[20px] text-on-surface leading-tight">Gulmarg Gondola Phase II</h3>
+              <p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Ascend to Apharwat Ridge — 3,979 m of Pir Panjal panoramas</p>
+            </div>
+            <button type="button" class="remove-item shrink-0 w-8 h-8 flex items-center justify-center text-on-surface-variant hover:text-[#ffb4ab] transition-colors" aria-label="Remove item">
+              <span class="material-symbols-outlined text-[20px]">delete</span>
+            </button>
+          </div>
+          <div class="flex flex-wrap items-end justify-between gap-3">
+            <div class="flex items-center gap-1">
+              <button type="button" data-qty-btn="-1" class="w-8 h-8 flex items-center justify-center bg-surface-container hover:bg-secondary hover:text-on-secondary text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-[16px]">remove</span>
+              </button>
+              <span class="qty-value w-9 text-center font-body-md text-body-md text-on-surface font-semibold">1</span>
+              <button type="button" data-qty-btn="1" class="w-8 h-8 flex items-center justify-center bg-surface-container hover:bg-secondary hover:text-on-secondary text-on-surface transition-colors">
+                <span class="material-symbols-outlined text-[16px]">add</span>
+              </button>
+              <span class="font-body-sm text-body-sm text-on-surface-variant ml-2">pass</span>
+            </div>
+            <div class="text-right">
+              <p class="line-total font-headline-sm text-[20px] text-secondary">₹2,800</p>
+              <p class="font-body-sm text-body-sm text-on-surface-variant">₹2,800 each</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Empty state -->
+      <div id="emptyCart" class="hidden bg-surface-container-low border border-outline-variant/20 p-space-lg text-center">
+        <span class="material-symbols-outlined text-outline text-[56px] mb-2">remove_shopping_cart</span>
+        <h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Your cart is empty</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Explore our handpicked holidays and begin crafting your next escape.</p>
+        <a href="index.html#packages" class="inline-flex items-center gap-2 px-6 py-3 bg-secondary text-on-secondary font-label-md text-label-md uppercase tracking-wider font-semibold hover:bg-secondary-fixed-dim transition-colors">
+          <span class="material-symbols-outlined text-[18px]">explore</span>
+          Browse Packages
+        </a>
+      </div>
+
+      <!-- Trust strip -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-xs">
+        <div class="flex items-center gap-2.5 bg-surface-container-low/60 border border-outline-variant/20 px-4 py-3">
+          <span class="material-symbols-outlined text-secondary text-[20px]">verified_user</span>
+          <span class="font-body-sm text-body-sm text-on-surface-variant">100% Financial Protection</span>
+        </div>
+        <div class="flex items-center gap-2.5 bg-surface-container-low/60 border border-outline-variant/20 px-4 py-3">
+          <span class="material-symbols-outlined text-secondary text-[20px]">event_available</span>
+          <span class="font-body-sm text-body-sm text-on-surface-variant">Free cancellation up to 15 days</span>
+        </div>
+        <div class="flex items-center gap-2.5 bg-surface-container-low/60 border border-outline-variant/20 px-4 py-3">
+          <span class="material-symbols-outlined text-secondary text-[20px]">support_agent</span>
+          <span class="font-body-sm text-body-sm text-on-surface-variant">24/7 WhatsApp concierge</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ───────── RIGHT: ORDER SUMMARY ───────── -->
+    <aside class="lg:col-span-4">
+      <div class="lg:sticky lg:top-28 bg-surface-container-low border border-outline-variant/30 shadow-[0_24px_60px_-12px_rgba(0,15,13,0.95)] overflow-hidden">
+
+        <div class="bg-primary-container px-5 py-4 flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary text-[20px]">receipt_long</span>
+            <span class="font-headline-sm text-[18px] text-on-surface leading-none">Order Summary</span>
+          </div>
+          <span class="px-2 py-0.5 bg-secondary text-on-secondary font-label-caps text-label-caps text-[9px] uppercase tracking-wider font-semibold">Live</span>
+        </div>
+
+        <div class="p-space-md space-y-space-sm">
+
+          <!-- Promo -->
+          <div>
+            <label class="font-label-caps text-label-caps text-primary uppercase text-[10px] tracking-[0.18em] flex items-center gap-1.5 mb-2">
+              <span class="material-symbols-outlined text-secondary text-[14px]">local_offer</span> Promo Code
+            </label>
+            <div class="flex gap-2">
+              <input id="promoInput" type="text" placeholder="Try ROYAL10" class="flex-1 px-3 py-2.5 bg-surface-container text-on-surface placeholder:text-on-surface-variant/40 font-body-md text-body-md outline-none border border-outline-variant/30 focus:border-secondary transition-colors uppercase tracking-wider text-[13px]"/>
+              <button type="button" id="applyPromoBtn" class="px-4 py-2.5 bg-surface-container-high hover:bg-secondary text-on-surface hover:text-on-secondary font-label-md text-label-md uppercase tracking-wider transition-colors">Apply</button>
+            </div>
+            <p id="promoMsg" class="hidden font-body-sm text-body-sm mt-2"></p>
+          </div>
+
+          <div class="border-t border-outline-variant/25 pt-space-sm space-y-2">
+            <div class="flex justify-between font-body-sm text-body-sm text-on-surface-variant">
+              <span>Subtotal</span>
+              <span id="summarySubtotal" class="text-on-surface font-medium">₹0</span>
+            </div>
+            <div id="discountRow" class="hidden justify-between font-body-sm text-body-sm text-[#4ade80]">
+              <span id="discountLabel">Discount</span>
+              <span id="summaryDiscount">−₹0</span>
+            </div>
+            <div class="flex justify-between font-body-sm text-body-sm text-on-surface-variant">
+              <span>GST (5%)</span>
+              <span id="summaryGst" class="text-on-surface font-medium">₹0</span>
+            </div>
+          </div>
+
+          <div class="border-t border-outline-variant/40 pt-space-sm flex items-baseline justify-between">
+            <div>
+              <p class="font-label-caps text-label-caps text-on-surface uppercase tracking-[0.18em] text-[11px]">Total Payable</p>
+              <p class="font-body-sm text-body-sm text-on-surface-variant">All taxes inclusive</p>
+            </div>
+            <span id="summaryTotal" class="font-headline-sm text-headline-sm text-secondary">₹0</span>
+          </div>
+
+          <button type="button" id="proceedBtn" class="w-full py-4 bg-secondary text-on-secondary font-label-md text-label-md uppercase tracking-[0.14em] font-semibold transition-all duration-300 hover:bg-secondary-fixed-dim hover:shadow-[0_0_36px_rgba(253,185,106,0.45)] active:scale-95 flex items-center justify-center gap-2">
+            <span>Proceed to Checkout</span>
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+          </button>
+
+          <div class="grid grid-cols-2 gap-2">
+            <a href="https://wa.me/919876543210?text=Hi%20Royal%20Verve%2C%20I%20need%20help%20with%20my%20cart." target="_blank" rel="noopener" class="py-3 flex items-center justify-center gap-1.5 bg-[#1faf54]/15 border border-[#1faf54]/40 text-[#4ade80] hover:bg-[#1faf54] hover:text-white font-label-md text-label-md uppercase tracking-wider transition-all active:scale-95">
+              <span class="material-symbols-outlined text-[16px]">chat</span> WhatsApp
+            </a>
+            <a href="tel:+911145892000" class="py-3 flex items-center justify-center gap-1.5 bg-surface-container-high hover:bg-surface-container-highest text-on-surface hover:text-secondary font-label-md text-label-md uppercase tracking-wider transition-all active:scale-95">
+              <span class="material-symbols-outlined text-[16px]">call</span> Call Us
+            </a>
+          </div>
+
+          <p class="font-body-sm text-body-sm text-on-surface-variant/70 text-center flex items-center justify-center gap-1.5 pt-1">
+            <span class="material-symbols-outlined text-secondary text-[14px]">lock</span>
+            Secure checkout · PCI-DSS compliant
+          </p>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ══════════════════ CHECKOUT ══════════════════ -->
+<section id="checkout" class="w-full bg-surface-container-lowest/70 py-space-xl">
+  <div class="w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin-tablet xl:px-margin">
+
+    <div class="max-w-2xl mb-space-lg">
+      <div class="flex items-center gap-2 mb-2">
+        <span class="material-symbols-outlined text-secondary text-[18px]">verified_user</span>
+        <span class="font-label-caps text-label-caps text-secondary uppercase tracking-[0.22em] text-[11px]">Final Step</span>
+      </div>
+      <h2 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface tracking-tight">
+        Secure <span class="italic font-editorial-accent text-secondary font-normal">Checkout</span>
+      </h2>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-2 font-light">Enter your traveller details and choose a payment method to confirm your royal sojourn.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md lg:gap-space-lg">
+
+      <!-- FORM -->
+      <div class="lg:col-span-7">
+        <form id="checkoutForm" novalidate class="bg-surface-container-low border border-outline-variant/25 shadow-[0_24px_60px_-12px_rgba(0,15,13,0.9)] p-space-md md:p-space-lg space-y-space-lg">
+
+          <!-- Traveller details -->
+          <div>
+            <h3 class="font-headline-sm text-[20px] text-on-surface mb-space-sm flex items-center gap-2">
+              <span class="material-symbols-outlined text-secondary text-[22px]">person</span>
+              Traveller Details
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm">
+              <div class="md:col-span-2">
+                <label class="font-label-caps text-label-caps text-primary uppercase text-[10px] tracking-[0.18em] block mb-1.5">Full Name *</label>
+                <input id="coName" name="name" required type="text" placeholder="e.g. Aarav Sharma" class="w-full px-4 py-3 bg-surface-container text-on-surface placeholder:text-on-surface-variant/40 font-body-md text-body-md outline-none border border-outline-variant/30 focus:border-secondary transition-colors"/>
+              </div>
+              <div>
+                <label class="font-label-caps text-label-caps text-primary uppercase text-[10px] tracking-[0.18em] block mb-1.5">Email Address *</label>
+                <input id="coEmail" name="email" required type="email" placeholder="you@example.com" class="w-full px-4 py-3 bg-surface-container text-on-surface placeholder:text-on-surface-variant/40 font-body-md text-body-md outline-none border border-outline-variant/30 focus:border-secondary transition-colors"/>
+              </div>
+              <div>
+                <label class="font-label-caps text-label-caps text-primary uppercase text-[10px] tracking-[0.18em] block mb-1.5">Phone / WhatsApp *</label>
+                <input id="coPhone" name="phone" required type="tel" placeholder="+91 98765 43210" class="w-full px-4 py-3 bg-surface-container text-on-surface placeholder:text-on-surface-variant/40 font-body-md text-body-md outline-none border border-outline-variant/30 focus:border-secondary transition-colors"/>
+              </div>
+              <div>
+                <label class="font-label-caps text-label-caps text-primary uppercase text-[10px] tracking-[0.18em] block mb-1.5">City *</label>
+                <input id="coCity" name="city" required type="text" placeholder="Mumbai" class="w-full px-4 py-3 bg-surface-container text-on-surface placeholder:text-on-surface-variant/40 font-body-md text-body-md outline-none border border-outline-variant/30 focus:border-secondary transition-colors"/>
+              </div>
+              <div>
+                <label class="font-label-caps text-label-caps text-primary uppercase text-[10px] tracking-[0.18em] block mb-1.5">PIN Code *</label>
+                <input id="coPin" name="pin" required type="text" inputmode="numeric" pattern="[0-9]{5,6}" placeholder="400001" class="w-full px-4 py-3 bg-surface-container text-on-surface placeholder:text-on-surface-variant/40 font-body-md text-body-md outline-none border border-outline-variant/30 focus:border-secondary transition-colors"/>
+              </div>
+              <div class="md:col-span-2">
+                <label class="font-label-caps text-label-caps text-primary uppercase text-[10px] tracking-[0.18em] block mb-1.5">Preferred Travel Date *</label>
+                <input id="coDate" name="date" required type="date" class="w-full px-4 py-3 bg-surface-container text-on-surface font-body-md text-body-md outline-none border border-outline-variant/30 focus:border-secondary transition-colors"/>
+              </div>
+              <div class="md:col-span-2">
+                <label class="font-label-caps text-label-caps text-primary uppercase text-[10px] tracking-[0.18em] block mb-1.5">Special Requests</label>
+                <textarea id="coNotes" name="notes" rows="3" placeholder="Pure Jain meals, elderly travellers, anniversary celebration, houseboat with heating…" class="w-full px-4 py-3 bg-surface-container text-on-surface placeholder:text-on-surface-variant/40 font-body-md text-body-md outline-none border border-outline-variant/30 focus:border-secondary transition-colors resize-none"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Payment method -->
+          <div class="pt-space-md border-t border-outline-variant/25">
+            <h3 class="font-headline-sm text-[20px] text-on-surface mb-space-sm flex items-center gap-2">
+              <span class="material-symbols-outlined text-secondary text-[22px]">credit_card</span>
+              Payment Method
+            </h3>
+            <div class="space-y-2">
+              <label class="flex items-center gap-3 p-3.5 bg-surface-container border border-outline-variant/30 hover:border-secondary/60 cursor-pointer transition-colors has-[:checked]:border-secondary has-[:checked]:bg-secondary/10">
+                <input type="radio" name="paymethod" value="UPI" checked class="w-4 h-4 accent-[#fdb96a]"/>
+                <span class="material-symbols-outlined text-secondary text-[20px]">qr_code_2</span>
+                <div class="flex-1">
+                  <p class="font-body-md text-body-md text-on-surface">UPI / GPay / PhonePe</p>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">Instant · No charges</p>
+                </div>
+              </label>
+              <label class="flex items-center gap-3 p-3.5 bg-surface-container border border-outline-variant/30 hover:border-secondary/60 cursor-pointer transition-colors has-[:checked]:border-secondary has-[:checked]:bg-secondary/10">
+                <input type="radio" name="paymethod" value="Card" class="w-4 h-4 accent-[#fdb96a]"/>
+                <span class="material-symbols-outlined text-secondary text-[20px]">credit_card</span>
+                <div class="flex-1">
+                  <p class="font-body-md text-body-md text-on-surface">Credit / Debit Card</p>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">Visa · Mastercard · Amex · RuPay</p>
+                </div>
+              </label>
+              <label class="flex items-center gap-3 p-3.5 bg-surface-container border border-outline-variant/30 hover:border-secondary/60 cursor-pointer transition-colors has-[:checked]:border-secondary has-[:checked]:bg-secondary/10">
+                <input type="radio" name="paymethod" value="NetBanking" class="w-4 h-4 accent-[#fdb96a]"/>
+                <span class="material-symbols-outlined text-secondary text-[20px]">account_balance</span>
+                <div class="flex-1">
+                  <p class="font-body-md text-body-md text-on-surface">Net Banking</p>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">All major Indian banks</p>
+                </div>
+              </label>
+              <label class="flex items-center gap-3 p-3.5 bg-surface-container border border-outline-variant/30 hover:border-secondary/60 cursor-pointer transition-colors has-[:checked]:border-secondary has-[:checked]:bg-secondary/10">
+                <input type="radio" name="paymethod" value="Deposit" class="w-4 h-4 accent-[#fdb96a]"/>
+                <span class="material-symbols-outlined text-secondary text-[20px]">savings</span>
+                <div class="flex-1">
+                  <p class="font-body-md text-body-md text-on-surface">Pay 20% Booking Deposit</p>
+                  <p id="depositHint" class="font-body-sm text-body-sm text-on-surface-variant">Balance due 15 days before travel</p>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <p id="coError" class="hidden font-body-sm text-body-sm text-[#ffb4ab] bg-[#93000a]/25 border border-[#93000a]/50 px-3 py-2"></p>
+        </form>
+      </div>
+
+      <!-- FINAL SUMMARY -->
+      <aside class="lg:col-span-5">
+        <div class="lg:sticky lg:top-28 bg-surface-container-low border border-outline-variant/30 shadow-[0_24px_60px_-12px_rgba(0,15,13,0.95)] overflow-hidden">
+          <div class="bg-primary-container px-5 py-4 flex items-center justify-between">
+            <span class="font-headline-sm text-[18px] text-on-surface">Final Amount</span>
+            <span class="material-symbols-outlined text-secondary text-[20px]">shield_lock</span>
+          </div>
+          <div class="p-space-md space-y-space-sm">
+            <div class="space-y-2">
+              <div class="flex justify-between font-body-sm text-body-sm text-on-surface-variant">
+                <span>Subtotal</span>
+                <span id="checkoutSubtotal" class="text-on-surface font-medium">₹0</span>
+              </div>
+              <div id="checkoutDiscountRow" class="hidden justify-between font-body-sm text-body-sm text-[#4ade80]">
+                <span>Promo Discount</span>
+                <span id="checkoutDiscount">−₹0</span>
+              </div>
+              <div class="flex justify-between font-body-sm text-body-sm text-on-surface-variant">
+                <span>GST (5%)</span>
+                <span id="checkoutGst" class="text-on-surface font-medium">₹0</span>
+              </div>
+            </div>
+
+            <div class="border-t border-outline-variant/40 pt-space-sm flex items-baseline justify-between">
+              <div>
+                <p class="font-label-caps text-label-caps text-on-surface uppercase tracking-[0.18em] text-[11px]">Amount Payable</p>
+                <p id="checkoutModeHint" class="font-body-sm text-body-sm text-on-surface-variant">Full payment</p>
+              </div>
+              <span id="checkoutTotal" class="font-headline-sm text-headline-sm text-secondary">₹0</span>
+            </div>
+
+            <button type="button" id="placeOrderBtn" class="w-full py-4 bg-secondary text-on-secondary font-label-md text-label-md uppercase tracking-[0.14em] font-semibold transition-all duration-300 hover:bg-secondary-fixed-dim hover:shadow-[0_0_36px_rgba(253,185,106,0.45)] active:scale-95 flex items-center justify-center gap-2">
+              <span class="material-symbols-outlined text-[20px]">lock</span>
+              <span id="placeOrderLabel">Pay Securely</span>
+            </button>
+
+            <p class="font-body-sm text-body-sm text-on-surface-variant/70 text-center flex items-center justify-center gap-1.5">
+              <span class="material-symbols-outlined text-secondary text-[14px]">shield_lock</span>
+              256-bit encrypted · PCI-DSS compliant gateway
+            </p>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</div>
+</main>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer class="w-full bg-primary-container text-on-surface pt-space-xl pb-space-lg shadow-[0_-16px_40px_-12px_rgba(0,15,13,0.85)]">
+  <div class="w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin-tablet xl:px-margin">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg lg:gap-space-xl pb-space-xl">
+      <div class="lg:col-span-5 flex flex-col items-start gap-space-md">
+        <div class="flex items-center gap-space-sm">
+          <span class="material-symbols-outlined text-secondary text-[30px]">explore</span>
+          <span class="font-headline-md text-headline-sm text-on-surface tracking-wider">ROYAL VERVE</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant max-w-md">Architects of bespoke royal odysseys and discreet encounters across the Indian subcontinent. Honoring four centuries of sovereign hospitality with contemporary cinematic refinement.</p>
+        <div class="flex flex-col gap-space-xs pt-space-sm">
+          <span class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase text-[10px]">Regional Timepieces</span>
+          <div class="flex items-center gap-space-md font-body-sm text-body-sm text-on-surface-variant">
+            <span>New Delhi <strong class="text-secondary font-normal">19:42 IST</strong></span>
+            <span class="text-outline-variant">•</span>
+            <span>London <strong class="text-on-surface font-normal">14:12 GMT</strong></span>
+            <span class="text-outline-variant">•</span>
+            <span>New York <strong class="text-on-surface font-normal">09:12 EST</strong></span>
+          </div>
+        </div>
+      </div>
+      <div class="lg:col-span-7 flex flex-col justify-between gap-space-lg">
+        <div class="bg-surface-container-low/70 backdrop-blur-xl p-space-md md:p-space-lg shadow-[inset_0_1px_1px_rgba(253,185,106,0.12)]">
+          <span class="font-label-caps text-label-caps text-secondary tracking-[0.2em] uppercase block mb-space-xs">The Sovereign Gazette</span>
+          <h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-sm">Private invitations, private journeys, and sensorial chronicles.</h3>
+          <form action="#" class="flex flex-col sm:flex-row gap-space-sm pt-space-xs">
+            <div class="flex-1 relative">
+              <input class="w-full px-space-md py-3 bg-surface-container-high/80 text-on-surface placeholder-on-surface-variant/50 font-body-md text-body-md outline-none focus:ring-1 focus:ring-secondary transition-all" placeholder="Enter your personal telegraph address" type="email"/>
+            </div>
+            <button class="px-8 py-3 bg-secondary text-on-secondary font-label-md text-label-md uppercase tracking-[0.15em] font-semibold transition-all duration-300 hover:bg-secondary-fixed-dim shadow-[0_0_20px_-4px_rgba(253,185,106,0.3)] shrink-0" type="submit">Subscribe</button>
+          </form>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-space-md pt-space-sm">
+          <div>
+            <h4 class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase mb-space-sm">Curated Realms</h4>
+            <ul class="flex flex-col gap-space-xs font-body-sm text-body-sm">
+              <li class="nav-underline-anim w-fit"><a class="text-on-surface-variant hover:text-secondary transition-colors" href="index.html#destinations">Kashmir Valleys</a></li>
+              <li class="nav-underline-anim w-fit"><a class="text-on-surface-variant hover:text-secondary transition-colors" href="index.html#destinations">Rajasthan Regalia</a></li>
+              <li class="nav-underline-anim w-fit"><a class="text-on-surface-variant hover:text-secondary transition-colors" href="index.html#destinations">Ladakh Sanctuary</a></li>
+              <li class="nav-underline-anim w-fit"><a class="text-on-surface-variant hover:text-secondary transition-colors" href="index.html#destinations">Varanasi Mystique</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase mb-space-sm">Private Concierge</h4>
+            <ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+              <li class="text-on-surface font-medium">Suvarna Palace Suite</li>
+              <li>Chanakyapuri, New Delhi</li>
+              <li>110021, Bharat</li>
+              <li class="pt-space-xs"><a class="text-secondary hover:text-secondary-fixed transition-colors underline-offset-4 hover:underline" href="mailto:concierge@royalverve.com">concierge@royalverve.com</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase mb-space-sm">The Royal Atelier</h4>
+            <ul class="flex flex-col gap-space-xs font-body-sm text-body-sm">
+              <li class="nav-underline-anim w-fit"><a class="text-on-surface-variant hover:text-secondary transition-colors" href="index.html#experiences">Charter Air &amp; Rail</a></li>
+              <li class="nav-underline-anim w-fit"><a class="text-on-surface-variant hover:text-secondary transition-colors" href="index.html#experiences">Private Fort Dinners</a></li>
+              <li class="nav-underline-anim w-fit"><a class="text-on-surface-variant hover:text-secondary transition-colors" href="index.html#packages">Wildlife Pavilions</a></li>
+              <li class="nav-underline-anim w-fit"><a class="text-on-surface-variant hover:text-secondary transition-colors" href="index.html">Heritage Preservation</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm text-on-surface-variant">
+      <p class="text-center md:text-left">© 2025 Royal Verve Private Luxury Travel Guild. All royal rights reserved.</p>
+      <div class="flex items-center gap-space-md">
+        <a class="hover:text-secondary transition-colors" href="#">Privacy Policy</a>
+        <span class="text-outline-variant">•</span>
+        <a class="hover:text-secondary transition-colors" href="#">Terms of Bespoke Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════ SUCCESS MODAL ══════════════════ -->
+<div id="successModal" class="fixed inset-0 z-[100] hidden">
+  <div class="absolute inset-0 bg-black/85 backdrop-blur-sm" id="successBackdrop"></div>
+  <div class="relative h-full w-full flex items-center justify-center p-4 overflow-y-auto">
+    <div class="w-full max-w-md bg-surface-container-low border border-secondary/40 shadow-[0_32px_90px_-16px_rgba(0,0,0,0.95)] p-8 text-center fade-in my-auto">
+      <div class="w-20 h-20 mx-auto rounded-full bg-secondary/15 flex items-center justify-center mb-5">
+        <span class="material-symbols-outlined text-secondary text-[44px]" style="font-variation-settings:'FILL' 1;">check_circle</span>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Booking Confirmed</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant mb-1">Your royal sojourn has been secured.</p>
+      <p class="font-body-sm text-body-sm text-on-surface-variant mb-6">Booking Ref: <span id="bookingRef" class="text-secondary font-semibold tracking-wider">RV-000000</span></p>
+      <p class="font-body-sm text-body-sm text-on-surface-variant mb-6">A confirmation has been sent to your email. Your private concierge will reach out on WhatsApp within 2 hours.</p>
+      <div class="flex flex-col sm:flex-row gap-2.5">
+        <a id="successWaLink" href="#" target="_blank" rel="noopener" class="flex-1 py-3.5 bg-[#1faf54]/15 border border-[#1faf54]/40 text-[#4ade80] hover:bg-[#1faf54] hover:text-white font-label-md text-label-md uppercase tracking-wider transition-all flex items-center justify-center gap-2">
+          <span class="material-symbols-outlined text-[18px]">chat</span> WhatsApp
+        </a>
+        <a href="index.html" class="flex-1 py-3.5 bg-surface-container-high hover:bg-secondary text-on-surface hover:text-on-secondary font-label-md text-label-md uppercase tracking-wider transition-all flex items-center justify-center">
+          Done
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ TOAST ══════════════════ -->
+<div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[120] hidden">
+  <div class="px-5 py-3 bg-surface-container-highest border border-secondary/40 shadow-[0_16px_40px_rgba(0,0,0,0.7)] flex items-center gap-2.5">
+    <span id="toastIcon" class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>
+    <span id="toastText" class="font-body-sm text-body-sm text-on-surface">Done</span>
+  </div>
+</div>
+
+<!-- ══════════════════ SCRIPTS ══════════════════ -->
+<script>
+(function () {
+  'use strict';
+
+  var GST_RATE     = 0.05;
+  var DEPOSIT_RATE = 0.20;
+  var WHATSAPP     = '919876543210';
+  var discountRate = 0;
+  var promoApplied = '';
+
+  var $ = function (id) { return document.getElementById(id); };
+  var fmt = function (n) { return '₹' + Math.round(n).toLocaleString('en-IN'); };
+
+  /* ───────── Core calculation ───────── */
+  function recalc() {
+    var subtotal = 0;
+    var count = 0;
+
+    document.querySelectorAll('.cart-item').forEach(function (item) {
+      var price = Number(item.dataset.price) || 0;
+      var qty   = Number(item.dataset.qty) || 0;
+      var line  = price * qty;
+
+      item.querySelector('.line-total').textContent = fmt(line);
+      item.querySelector('.qty-value').textContent  = qty;
+      subtotal += line;
+      count    += qty;
+    });
+
+    var discount = subtotal * discountRate;
+    var taxable  = subtotal - discount;
+    var gst      = taxable * GST_RATE;
+    var total    = taxable + gst;
+    var deposit  = total * DEPOSIT_RATE;
+
+    $('summarySubtotal').textContent = fmt(subtotal);
+    $('summaryGst').textContent      = fmt(gst);
+    $('summaryTotal').textContent    = fmt(total);
+
+    $('checkoutSubtotal').textContent = fmt(subtotal);
+    $('checkoutGst').textContent      = fmt(gst);
+    $('checkoutTotal').textContent    = fmt(total);
+
+    if (discountRate > 0) {
+      $('discountRow').classList.remove('hidden');
+      $('discountRow').classList.add('flex');
+      $('discountLabel').textContent = 'Discount (' + promoApplied + ')';
+      $('summaryDiscount').textContent = '−' + fmt(discount);
+
+      $('checkoutDiscountRow').classList.remove('hidden');
+      $('checkoutDiscountRow').classList.add('flex');
+      $('checkoutDiscount').textContent = '−' + fmt(discount);
+    } else {
+      $('discountRow').classList.add('hidden');
+      $('discountRow').classList.remove('flex');
+      $('checkoutDiscountRow').classList.add('hidden');
+      $('checkoutDiscountRow').classList.remove('flex');
+    }
+
+    $('depositHint').textContent = 'Pay ' + fmt(deposit) + ' now · balance before travel';
+
+    var method = document.querySelector('input[name="paymethod"]:checked');
+    updatePayLabel(method ? method.value : 'UPI', total, deposit);
+
+    $('headerCartCount').textContent = count;
+    $('headerCartCount').style.display = count > 0 ? 'flex' : 'none';
+
+    var items = document.querySelectorAll('.cart-item');
+    var hasItems = false;
+    items.forEach(function (i) { if (i.style.display !== 'none') hasItems = true; });
+
+    if (!hasItems) {
+      $('emptyCart').classList.remove('hidden');
+      $('proceedBtn').disabled = true;
+      $('proceedBtn').classList.add('opacity-50', 'cursor-not-allowed');
+      $('placeOrderBtn').disabled = true;
+      $('placeOrderBtn').classList.add('opacity-50', 'cursor-not-allowed');
+    } else {
+      $('emptyCart').classList.add('hidden');
+      $('proceedBtn').disabled = false;
+      $('proceedBtn').classList.remove('opacity-50', 'cursor-not-allowed');
+      $('placeOrderBtn').disabled = false;
+      $('placeOrderBtn').classList.remove('opacity-50', 'cursor-not-allowed');
+    }
+  }
+
+  /* ───────── Payment label ───────── */
+  function updatePayLabel(method, total, deposit) {
+    if (method === 'Deposit') {
+      $('placeOrderLabel').textContent = 'Pay Deposit ' + fmt(deposit);
+      $('checkoutModeHint').textContent = '20% booking deposit';
+      $('checkoutTotal').textContent = fmt(deposit);
+    } else {
+      $('placeOrderLabel').textContent = 'Pay ' + fmt(total) + ' Securely';
+      $('checkoutModeHint').textContent = 'Full payment';
+      $('checkoutTotal').textContent = fmt(total);
+    }
+  }
+
+  /* ───────── Quantity buttons ───────── */
+  document.querySelectorAll('[data-qty-btn]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.cart-item');
+      var delta = Number(btn.dataset.qtyBtn);
+      var next = Number(item.dataset.qty) + delta;
+      if (next < 1) return;
+      if (next > 12) return;
+      item.dataset.qty = next;
+      recalc();
+    });
+  });
+
+  /* ───────── Remove items ───────── */
+  document.querySelectorAll('.remove-item').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.cart-item');
+      var name = item.dataset.name || 'Item';
+      item.style.display = 'none';
+      recalc();
+      showToast(name + ' removed from cart');
+    });
+  });
+
+  /* ───────── Promo codes ───────── */
+  var PROMOS = {
+    'ROYAL10': { rate: 0.10, label: 'ROYAL10' },
+    'VERVE5':  { rate: 0.05, label: 'VERVE5' },
+    'KASHMIR15': { rate: 0.15, label: 'KASHMIR15' }
+  };
+
+  $('applyPromoBtn').addEventListener('click', function () {
+    var code = ($('promoInput').value || '').trim().toUpperCase();
+    var msg  = $('promoMsg');
+
+    if (!code) {
+      msg.textContent = 'Please enter a promo code.';
+      msg.className = 'font-body-sm text-body-sm mt-2 text-[#ffb4ab]';
+      return;
+    }
+
+    if (PROMOS[code]) {
+      discountRate = PROMOS[code].rate;
+      promoApplied = code;
+      msg.textContent = '✓ Code applied — ' + Math.round(discountRate * 100) + '% off subtotal.';
+      msg.className = 'font-body-sm text-body-sm mt-2 text-[#4ade80]';
+      recalc();
+      showToast('Promo ' + code + ' applied');
+    } else if (discountRate > 0) {
+      discountRate = 0;
+      promoApplied = '';
+      msg.textContent = 'Invalid code — previous discount removed.';
+      msg.className = 'font-body-sm text-body-sm mt-2 text-[#ffb4ab]';
+      recalc();
+    } else {
+      msg.textContent = 'Invalid promo code. Try ROYAL10.';
+      msg.className = 'font-body-sm text-body-sm mt-2 text-[#ffb4ab]';
+    }
+  });
+
+  /* ───────── Payment radio ───────── */
+  document.querySelectorAll('input[name="paymethod"]').forEach(function (r) {
+    r.addEventListener('change', recalc);
+  });
+
+  /* ───────── Proceed to checkout ───────── */
+  $('proceedBtn').addEventListener('click', function () {
+    document.getElementById('checkout').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  /* ───────── Date min ───────── */
+  var today = new Date().toISOString().split('T')[0];
+  var dateInput = $('coDate');
+  if (dateInput) dateInput.min = today;
+
+  /* ───────── Place order ───────── */
+  $('placeOrderBtn').addEventListener('click', function () {
+    var errEl = $('coError');
+    errEl.classList.add('hidden');
+
+    var name  = ($('coName').value || '').trim();
+    var email = ($('coEmail').value || '').trim();
+    var phone = ($('coPhone').value || '').trim();
+    var city  = ($('coCity').value || '').trim();
+    var pin   = ($('coPin').value || '').trim();
+    var date  = $('coDate').value;
+
+    function fail(msg) {
+      errEl.textContent = msg;
+      errEl.classList.remove('hidden');
+      errEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    if (!name)  return fail('Please enter the lead traveller\'s full name.');
+    if (!email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return fail('Please enter a valid email address.');
+    if (!phone || phone.replace(/\D/g,'').length < 8) return fail('Please enter a valid phone number.');
+    if (!city)  return fail('Please enter your city.');
+    if (!pin || pin.length < 5) return fail('Please enter a valid PIN code.');
+    if (!date)  return fail('Please select your preferred travel date.');
+
+    var method = document.querySelector('input[name="paymethod"]:checked').value;
+
+    var subtotal = 0;
+    var itemLines = [];
+    document.querySelectorAll('.cart-item').forEach(function (item) {
+      if (item.style.display === 'none') return;
+      var p = Number(item.dataset.price) || 0;
+      var q = Number(item.dataset.qty) || 0;
+      subtotal += p * q;
+      itemLines.push(item.dataset.name + ' × ' + q);
+    });
+
+    var discount = subtotal * discountRate;
+    var gst      = (subtotal - discount) * GST_RATE;
+    var total    = subtotal - discount + gst;
+    var payable  = method === 'Deposit' ? total * DEPOSIT_RATE : total;
+
+    var btn = this;
+    var original = btn.innerHTML;
+    btn.disabled = true;
+    btn.innerHTML = '<span class="spinner"></span><span class="ml-2">Processing…</span>';
+
+    setTimeout(function () {
+      btn.disabled = false;
+      btn.innerHTML = original;
+
+      var ref = 'RV-' + Math.floor(100000 + Math.random() * 900000);
+      $('bookingRef').textContent = ref;
+
+      var msg =
+        'Hello Royal Verve! I have just completed checkout.%0A%0A' +
+        '*Booking Ref:* ' + ref + '%0A' +
+        '*Name:* ' + name + '%0A' +
+        '*Phone:* ' + phone + '%0A' +
+        '*Email:* ' + email + '%0A' +
+        '*City / PIN:* ' + city + ' — ' + pin + '%0A' +
+        '*Travel Date:* ' + date + '%0A' +
+        '*Items:* ' + itemLines.join(' | ') + '%0A' +
+        '*Payment Mode:* ' + method + '%0A' +
+        '*Amount:* ' + fmt(payable) + '%0A%0A' +
+        'Please confirm my booking and share the itinerary.';
+
+      $('successWaLink').href = 'https://wa.me/' + WHATSAPP + '?text=' + msg;
+      $('successModal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }, 1500);
+  });
+
+  /* ───────── Close modal ───────── */
+  function closeSuccess() {
+    $('successModal').classList.add('hidden');
+    document.body.style.overflow = '';
+  }
+  $('successBackdrop').addEventListener('click', closeSuccess);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeSuccess();
+  });
+
+  /* ───────── Toast ───────── */
+  var toastTimer;
+  function showToast(text) {
+    var t = $('toast');
+    $('toastText').textContent = text;
+    $('toastIcon').textContent = 'check_circle';
+    $('toastIcon').style.color = '#fdb96a';
+    t.classList.remove('hidden');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.add('hidden'); }, 2800);
+  }
+
+  /* ───────── Init ───────── */
+  recalc();
+})();
+</script>
+
+</body></html>
